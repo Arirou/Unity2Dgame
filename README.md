@@ -52,5 +52,3 @@ Les dossiers suivants ne sont pas inclus car générés automatiquement par Unit
 ## Auteur
 
 Théo Duterte–Richardot
-
-## Remarques
