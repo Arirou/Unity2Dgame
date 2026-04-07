@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 96db97032ab50cb45aeb919a3c7563c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1542302868405860099
+    second: Archer_roll0001-sheet_0
+  - first:
+      213: 6067300657632402241
+    second: Archer_roll0001-sheet_1
+  - first:
+      213: 5755690361238392748
+    second: Archer_roll0001-sheet_2
+  - first:
+      213: -6493522718863692130
+    second: Archer_roll0001-sheet_3
+  - first:
+      213: 8997726147635098782
+    second: Archer_roll0001-sheet_4
+  - first:
+      213: 7862982487093669979
+    second: Archer_roll0001-sheet_5
+  - first:
+      213: -6750828290423352515
+    second: Archer_roll0001-sheet_6
+  - first:
+      213: 8315592993549150898
+    second: Archer_roll0001-sheet_7
+  - first:
+      213: 2491375500412715953
+    second: Archer_roll0001-sheet_8
+  - first:
+      213: 5172426560123797449
+    second: Archer_roll0001-sheet_9
+  - first:
+      213: -2506657513422501960
+    second: Archer_roll0001-sheet_10
+  - first:
+      213: -9006020275157046581
+    second: Archer_roll0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df84a9076b3a89ae0800000000000000
+      internalID: -1542302868405860099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b5cab5dc1633450800000000000000
+      internalID: 6067300657632402241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 20
+        width: 80
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf01ca73e150ef40800000000000000
+      internalID: 5755690361238392748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 19
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e6339cd7f52e5a0800000000000000
+      internalID: -6493522718863692130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 19
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94b80062485edc70800000000000000
+      internalID: 8997726147635098782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 19
+        width: 59
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50f55289ecee1d60800000000000000
+      internalID: 7862982487093669979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 19
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3398a1ff6d3052a0800000000000000
+      internalID: -6750828290423352515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 19
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba693d05cbe66370800000000000000
+      internalID: 8315592993549150898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 19
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3063851d4239220800000000000000
+      internalID: 2491375500412715953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 19
+        width: 59
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf79fe3d8628c740800000000000000
+      internalID: 5172426560123797449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 19
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b743eab540963dd0800000000000000
+      internalID: -2506657513422501960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_roll0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 19
+        width: 53
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca6c439640340380800000000000000
+      internalID: -9006020275157046581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_roll0001-sheet_0: -1542302868405860099
+      Archer_roll0001-sheet_1: 6067300657632402241
+      Archer_roll0001-sheet_10: -2506657513422501960
+      Archer_roll0001-sheet_11: -9006020275157046581
+      Archer_roll0001-sheet_2: 5755690361238392748
+      Archer_roll0001-sheet_3: -6493522718863692130
+      Archer_roll0001-sheet_4: 8997726147635098782
+      Archer_roll0001-sheet_5: 7862982487093669979
+      Archer_roll0001-sheet_6: -6750828290423352515
+      Archer_roll0001-sheet_7: 8315592993549150898
+      Archer_roll0001-sheet_8: 2491375500412715953
+      Archer_roll0001-sheet_9: 5172426560123797449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

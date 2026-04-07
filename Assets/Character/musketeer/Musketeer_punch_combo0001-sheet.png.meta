@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 5689f5aea17276541bb4b0fed81fdb5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3611084468342382679
+    second: Musketeer_punch_combo0001-sheet_0
+  - first:
+      213: 3869648376440022435
+    second: Musketeer_punch_combo0001-sheet_1
+  - first:
+      213: -3640418352324085238
+    second: Musketeer_punch_combo0001-sheet_2
+  - first:
+      213: -8691601011722002443
+    second: Musketeer_punch_combo0001-sheet_3
+  - first:
+      213: -5209527759936393816
+    second: Musketeer_punch_combo0001-sheet_4
+  - first:
+      213: -2411198104307052507
+    second: Musketeer_punch_combo0001-sheet_5
+  - first:
+      213: 850994876581161293
+    second: Musketeer_punch_combo0001-sheet_6
+  - first:
+      213: -4376990637321515806
+    second: Musketeer_punch_combo0001-sheet_7
+  - first:
+      213: 1869916341275804143
+    second: Musketeer_punch_combo0001-sheet_8
+  - first:
+      213: -3897506229784248496
+    second: Musketeer_punch_combo0001-sheet_9
+  - first:
+      213: -1612187510974722804
+    second: Musketeer_punch_combo0001-sheet_10
+  - first:
+      213: -7040800852400712211
+    second: Musketeer_punch_combo0001-sheet_11
+  - first:
+      213: -9065163407391212313
+    second: Musketeer_punch_combo0001-sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af9582fec9d2edc0800000000000000
+      internalID: -3611084468342382679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5ef5332b0c3b530800000000000000
+      internalID: 3869648376440022435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 19
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0af8ebdbc2aa7dc0800000000000000
+      internalID: -3640418352324085238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 19
+        width: 55
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff52ee0eea316780800000000000000
+      internalID: -8691601011722002443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 19
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad64758a1a04b7b0800000000000000
+      internalID: -5209527759936393816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520dea56914b98ed0800000000000000
+      internalID: -2411198104307052507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d492c4cd4575fcb00800000000000000
+      internalID: 850994876581161293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec8d35a43ec143c0800000000000000
+      internalID: -4376990637321515806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe14171510743f910800000000000000
+      internalID: 1869916341275804143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 19
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f76dfdbb649e9c0800000000000000
+      internalID: -3897506229784248496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 19
+        width: 55
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dc701200c50a9e0800000000000000
+      internalID: -1612187510974722804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 19
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de55362bdec0a4e90800000000000000
+      internalID: -7040800852400712211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_punch_combo0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 19
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecb39709e1123280800000000000000
+      internalID: -9065163407391212313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_punch_combo0001-sheet_0: -3611084468342382679
+      Musketeer_punch_combo0001-sheet_1: 3869648376440022435
+      Musketeer_punch_combo0001-sheet_10: -1612187510974722804
+      Musketeer_punch_combo0001-sheet_11: -7040800852400712211
+      Musketeer_punch_combo0001-sheet_12: -9065163407391212313
+      Musketeer_punch_combo0001-sheet_2: -3640418352324085238
+      Musketeer_punch_combo0001-sheet_3: -8691601011722002443
+      Musketeer_punch_combo0001-sheet_4: -5209527759936393816
+      Musketeer_punch_combo0001-sheet_5: -2411198104307052507
+      Musketeer_punch_combo0001-sheet_6: 850994876581161293
+      Musketeer_punch_combo0001-sheet_7: -4376990637321515806
+      Musketeer_punch_combo0001-sheet_8: 1869916341275804143
+      Musketeer_punch_combo0001-sheet_9: -3897506229784248496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

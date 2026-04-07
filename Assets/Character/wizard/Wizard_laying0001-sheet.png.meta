@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 85ad966168e6e4443a7d76d91991854b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1536722240939623271
+    second: Wizard_laying0001-sheet_0
+  - first:
+      213: -4014916016865385086
+    second: Wizard_laying0001-sheet_1
+  - first:
+      213: -7823746848240739751
+    second: Wizard_laying0001-sheet_2
+  - first:
+      213: -3078283795503149367
+    second: Wizard_laying0001-sheet_3
+  - first:
+      213: 8060631339498178889
+    second: Wizard_laying0001-sheet_4
+  - first:
+      213: -6027940880410167209
+    second: Wizard_laying0001-sheet_5
+  - first:
+      213: 7034665421673383731
+    second: Wizard_laying0001-sheet_6
+  - first:
+      213: 1038611447212466297
+    second: Wizard_laying0001-sheet_7
+  - first:
+      213: -3192209504149417048
+    second: Wizard_laying0001-sheet_8
+  - first:
+      213: 4122744178553489501
+    second: Wizard_laying0001-sheet_9
+  - first:
+      213: 6235775615925786597
+    second: Wizard_laying0001-sheet_10
+  - first:
+      213: -7480269292468500816
+    second: Wizard_laying0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76306a97cb8835510800000000000000
+      internalID: 1536722240939623271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28566b397272848c0800000000000000
+      internalID: -4014916016865385086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a570a81b77c6390800000000000000
+      internalID: -7823746848240739751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce813b823db745d0800000000000000
+      internalID: -3078283795503149367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9498b280f7d1ddf60800000000000000
+      internalID: 8060631339498178889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758b818e4b3785ca0800000000000000
+      internalID: -6027940880410167209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337c0940ee620a160800000000000000
+      internalID: 7034665421673383731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970e0c2cb93e96e00800000000000000
+      internalID: 1038611447212466297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a35c887e5ef2b3d0800000000000000
+      internalID: -3192209504149417048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d588d76bcfde63930800000000000000
+      internalID: 4122744178553489501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e79c4652ece98650800000000000000
+      internalID: 6235775615925786597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_laying0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 19
+        width: 96
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6072ee5beb03890800000000000000
+      internalID: -7480269292468500816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_laying0001-sheet_0: 1536722240939623271
+      Wizard_laying0001-sheet_1: -4014916016865385086
+      Wizard_laying0001-sheet_10: 6235775615925786597
+      Wizard_laying0001-sheet_11: -7480269292468500816
+      Wizard_laying0001-sheet_2: -7823746848240739751
+      Wizard_laying0001-sheet_3: -3078283795503149367
+      Wizard_laying0001-sheet_4: 8060631339498178889
+      Wizard_laying0001-sheet_5: -6027940880410167209
+      Wizard_laying0001-sheet_6: 7034665421673383731
+      Wizard_laying0001-sheet_7: 1038611447212466297
+      Wizard_laying0001-sheet_8: -3192209504149417048
+      Wizard_laying0001-sheet_9: 4122744178553489501
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

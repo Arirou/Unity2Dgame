@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: de8e5ab49f7cd73408ba395a46aff62d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 423294623198086664
+    second: Archer_crawl0001-sheet_0
+  - first:
+      213: 305761123432845376
+    second: Archer_crawl0001-sheet_1
+  - first:
+      213: -8726253064351860502
+    second: Archer_crawl0001-sheet_2
+  - first:
+      213: -5835954005602064516
+    second: Archer_crawl0001-sheet_3
+  - first:
+      213: -4809594560282274968
+    second: Archer_crawl0001-sheet_4
+  - first:
+      213: 8968186396966240702
+    second: Archer_crawl0001-sheet_5
+  - first:
+      213: 9664314337322229
+    second: Archer_crawl0001-sheet_6
+  - first:
+      213: -5918845633546396974
+    second: Archer_crawl0001-sheet_7
+  - first:
+      213: 7298167532542558956
+    second: Archer_crawl0001-sheet_8
+  - first:
+      213: -7180174458205214588
+    second: Archer_crawl0001-sheet_9
+  - first:
+      213: 185760305283992880
+    second: Archer_crawl0001-sheet_10
+  - first:
+      213: 3001148995282024599
+    second: Archer_crawl0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8060e039738dfd500800000000000000
+      internalID: 423294623198086664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 19
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040d65c2f184e3400800000000000000
+      internalID: 305761123432845376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 19
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8b427521f16e680800000000000000
+      internalID: -8726253064351860502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 19
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77229a80c6820fa0800000000000000
+      internalID: -5835954005602064516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 19
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86359b0da33e04db0800000000000000
+      internalID: -4809594560282274968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 19
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1c9a63306657c70800000000000000
+      internalID: 8968186396966240702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 19
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4e21784a5522000800000000000000
+      internalID: 9664314337322229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 19
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da581471490cdda0800000000000000
+      internalID: -5918845633546396974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 19
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce20d7814bc484560800000000000000
+      internalID: 7298167532542558956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 19
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48868595f55ea5c90800000000000000
+      internalID: -7180174458205214588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 19
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d02d17304f39200800000000000000
+      internalID: 185760305283992880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_crawl0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 19
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7983ec54c1936a920800000000000000
+      internalID: 3001148995282024599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_crawl0001-sheet_0: 423294623198086664
+      Archer_crawl0001-sheet_1: 305761123432845376
+      Archer_crawl0001-sheet_10: 185760305283992880
+      Archer_crawl0001-sheet_11: 3001148995282024599
+      Archer_crawl0001-sheet_2: -8726253064351860502
+      Archer_crawl0001-sheet_3: -5835954005602064516
+      Archer_crawl0001-sheet_4: -4809594560282274968
+      Archer_crawl0001-sheet_5: 8968186396966240702
+      Archer_crawl0001-sheet_6: 9664314337322229
+      Archer_crawl0001-sheet_7: -5918845633546396974
+      Archer_crawl0001-sheet_8: 7298167532542558956
+      Archer_crawl0001-sheet_9: -7180174458205214588
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

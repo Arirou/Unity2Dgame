@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: d99d88ef096ab9d488e7623207b9e7e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3993799685360045702
+    second: Archer_fall0001-sheet_0
+  - first:
+      213: -9193020866482363870
+    second: Archer_fall0001-sheet_1
+  - first:
+      213: 5331963331426912630
+    second: Archer_fall0001-sheet_2
+  - first:
+      213: -4938236420507243600
+    second: Archer_fall0001-sheet_3
+  - first:
+      213: -8205581840982319660
+    second: Archer_fall0001-sheet_4
+  - first:
+      213: -5387337800702498530
+    second: Archer_fall0001-sheet_5
+  - first:
+      213: 7986042808734739265
+    second: Archer_fall0001-sheet_6
+  - first:
+      213: 8340062227584814084
+    second: Archer_fall0001-sheet_7
+  - first:
+      213: -6749017145471153030
+    second: Archer_fall0001-sheet_8
+  - first:
+      213: 3724145117701859439
+    second: Archer_fall0001-sheet_9
+  - first:
+      213: 1917047180439722820
+    second: Archer_fall0001-sheet_10
+  - first:
+      213: -836695338480408331
+    second: Archer_fall0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 27
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec3fd57a3dc6730800000000000000
+      internalID: 3993799685360045702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 27
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222a0988a34db6080800000000000000
+      internalID: -9193020866482363870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 27
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6790c156660fef940800000000000000
+      internalID: 5331963331426912630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 27
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe4c2b32cd77bb0800000000000000
+      internalID: -4938236420507243600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 27
+        width: 67
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd5ad86acaef1e80800000000000000
+      internalID: -8205581840982319660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 27
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19e71840d45c35b0800000000000000
+      internalID: -5387337800702498530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 27
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b62b76f9f14de60800000000000000
+      internalID: 7986042808734739265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 27
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c88df886addb370800000000000000
+      internalID: 8340062227584814084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 27
+        width: 67
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ccb2df9aca652a0800000000000000
+      internalID: -6749017145471153030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 27
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68ef90d042dea330800000000000000
+      internalID: 3724145117701859439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 27
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b16cfe048ba9a10800000000000000
+      internalID: 1917047180439722820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_fall0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 27
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f866acc5067364f0800000000000000
+      internalID: -836695338480408331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_fall0001-sheet_0: 3993799685360045702
+      Archer_fall0001-sheet_1: -9193020866482363870
+      Archer_fall0001-sheet_10: 1917047180439722820
+      Archer_fall0001-sheet_11: -836695338480408331
+      Archer_fall0001-sheet_2: 5331963331426912630
+      Archer_fall0001-sheet_3: -4938236420507243600
+      Archer_fall0001-sheet_4: -8205581840982319660
+      Archer_fall0001-sheet_5: -5387337800702498530
+      Archer_fall0001-sheet_6: 7986042808734739265
+      Archer_fall0001-sheet_7: 8340062227584814084
+      Archer_fall0001-sheet_8: -6749017145471153030
+      Archer_fall0001-sheet_9: 3724145117701859439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

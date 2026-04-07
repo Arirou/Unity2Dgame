@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 7aad5473ba724764f9631e27d4ccd8e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -848631517914262656
+    second: Pirate_swim0001-sheet_0
+  - first:
+      213: -7754894449499755915
+    second: Pirate_swim0001-sheet_1
+  - first:
+      213: -5184878477620457942
+    second: Pirate_swim0001-sheet_2
+  - first:
+      213: 7714452132739897088
+    second: Pirate_swim0001-sheet_3
+  - first:
+      213: -1762883185630888616
+    second: Pirate_swim0001-sheet_4
+  - first:
+      213: -1722236241540014481
+    second: Pirate_swim0001-sheet_5
+  - first:
+      213: -8742593841760883468
+    second: Pirate_swim0001-sheet_6
+  - first:
+      213: 8936906966299156559
+    second: Pirate_swim0001-sheet_7
+  - first:
+      213: 5150817469698063022
+    second: Pirate_swim0001-sheet_8
+  - first:
+      213: -8060393888485850416
+    second: Pirate_swim0001-sheet_9
+  - first:
+      213: -3337561248541101283
+    second: Pirate_swim0001-sheet_10
+  - first:
+      213: -2741925212891149622
+    second: Pirate_swim0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 19
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0831585712e0934f0800000000000000
+      internalID: -848631517914262656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 21
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2bead594116490800000000000000
+      internalID: -7754894449499755915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 22
+        width: 81
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e4dd9ce7c9b08b0800000000000000
+      internalID: -5184878477620457942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 21
+        width: 91
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00757b0875d3f0b60800000000000000
+      internalID: 7714452132739897088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 22
+        width: 85
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d36f3351bf887e0800000000000000
+      internalID: -1762883185630888616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 22
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e14bb53436918e0800000000000000
+      internalID: -1722236241540014481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 23
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc235e98311ca680800000000000000
+      internalID: -8742593841760883468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 24
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40a9fc3985460c70800000000000000
+      internalID: 8936906966299156559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 25
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaaba30d2316b7740800000000000000
+      internalID: 5150817469698063022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 22
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d24217d67ab32090800000000000000
+      internalID: -8060393888485850416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 20
+        width: 64
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1339944ab99ea1d0800000000000000
+      internalID: -3337561248541101283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_swim0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 19
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca8fe4db89b2f9d0800000000000000
+      internalID: -2741925212891149622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pirate_swim0001-sheet_0: -848631517914262656
+      Pirate_swim0001-sheet_1: -7754894449499755915
+      Pirate_swim0001-sheet_10: -3337561248541101283
+      Pirate_swim0001-sheet_11: -2741925212891149622
+      Pirate_swim0001-sheet_2: -5184878477620457942
+      Pirate_swim0001-sheet_3: 7714452132739897088
+      Pirate_swim0001-sheet_4: -1762883185630888616
+      Pirate_swim0001-sheet_5: -1722236241540014481
+      Pirate_swim0001-sheet_6: -8742593841760883468
+      Pirate_swim0001-sheet_7: 8936906966299156559
+      Pirate_swim0001-sheet_8: 5150817469698063022
+      Pirate_swim0001-sheet_9: -8060393888485850416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

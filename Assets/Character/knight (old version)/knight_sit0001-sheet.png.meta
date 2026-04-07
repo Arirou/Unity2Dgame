@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: e5f6691a43342b94da07f449caaa60d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4499344890770730160
+    second: knight_sit0001-sheet_0
+  - first:
+      213: -6009360420013141396
+    second: knight_sit0001-sheet_1
+  - first:
+      213: 3265730829451005045
+    second: knight_sit0001-sheet_2
+  - first:
+      213: 2009348458836958372
+    second: knight_sit0001-sheet_3
+  - first:
+      213: -5664368894996928150
+    second: knight_sit0001-sheet_4
+  - first:
+      213: -1560982630270496992
+    second: knight_sit0001-sheet_5
+  - first:
+      213: 4882213914290491641
+    second: knight_sit0001-sheet_6
+  - first:
+      213: -4739160523564589562
+    second: knight_sit0001-sheet_7
+  - first:
+      213: -8411988179891334825
+    second: knight_sit0001-sheet_8
+  - first:
+      213: 4832194081666649046
+    second: knight_sit0001-sheet_9
+  - first:
+      213: 4742438938591784256
+    second: knight_sit0001-sheet_10
+  - first:
+      213: -7339743274571462527
+    second: knight_sit0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcab50f652e07e30800000000000000
+      internalID: 4499344890770730160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6213d579867a9ca0800000000000000
+      internalID: -6009360420013141396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c087503e4325d20800000000000000
+      internalID: 3265730829451005045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac94fef6c3a2eb10800000000000000
+      internalID: 2009348458836958372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 19
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69afe8408e1461b0800000000000000
+      internalID: -5664368894996928150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 19
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f0c267196465ae0800000000000000
+      internalID: -1560982630270496992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 19
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f011ce10bb11c340800000000000000
+      internalID: 4882213914290491641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 19
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ed06bec9e1b3eb0800000000000000
+      internalID: -4739160523564589562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 19
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751dacaa15d924b80800000000000000
+      internalID: -8411988179891334825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db4c7b4ae66f0340800000000000000
+      internalID: 4832194081666649046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d6ebf861780d140800000000000000
+      internalID: 4742438938591784256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sit0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 19
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1880b90216ef32a90800000000000000
+      internalID: -7339743274571462527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_sit0001-sheet_0: 4499344890770730160
+      knight_sit0001-sheet_1: -6009360420013141396
+      knight_sit0001-sheet_10: 4742438938591784256
+      knight_sit0001-sheet_11: -7339743274571462527
+      knight_sit0001-sheet_2: 3265730829451005045
+      knight_sit0001-sheet_3: 2009348458836958372
+      knight_sit0001-sheet_4: -5664368894996928150
+      knight_sit0001-sheet_5: -1560982630270496992
+      knight_sit0001-sheet_6: 4882213914290491641
+      knight_sit0001-sheet_7: -4739160523564589562
+      knight_sit0001-sheet_8: -8411988179891334825
+      knight_sit0001-sheet_9: 4832194081666649046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 593bcd6bfb00c1941bfc0c758b09c511
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7169779248346979984
+    second: Wizard_crouch0001-sheet_0
+  - first:
+      213: -1468376732703299732
+    second: Wizard_crouch0001-sheet_1
+  - first:
+      213: -4226531459517810471
+    second: Wizard_crouch0001-sheet_2
+  - first:
+      213: -3683442816429643600
+    second: Wizard_crouch0001-sheet_3
+  - first:
+      213: 7566512377108458317
+    second: Wizard_crouch0001-sheet_4
+  - first:
+      213: -3993844639993871603
+    second: Wizard_crouch0001-sheet_5
+  - first:
+      213: -1019081172818357244
+    second: Wizard_crouch0001-sheet_6
+  - first:
+      213: -3431617985834686761
+    second: Wizard_crouch0001-sheet_7
+  - first:
+      213: -2708373963539436950
+    second: Wizard_crouch0001-sheet_8
+  - first:
+      213: 5304920018791748395
+    second: Wizard_crouch0001-sheet_9
+  - first:
+      213: -6397415142803452835
+    second: Wizard_crouch0001-sheet_10
+  - first:
+      213: 6890259922651097465
+    second: Wizard_crouch0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 19
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e50bf3d3c208360800000000000000
+      internalID: 7169779248346979984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 19
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6765c234274f9be0800000000000000
+      internalID: -1468376732703299732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 19
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d87d6bd7085855c0800000000000000
+      internalID: -4226531459517810471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 19
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b82f303648c1ecc0800000000000000
+      internalID: -3683442816429643600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 19
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b652afae6a10960800000000000000
+      internalID: 7566512377108458317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 19
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d034111d5730398c0800000000000000
+      internalID: -3993844639993871603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 19
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4049fd8921f7bd1f0800000000000000
+      internalID: -1019081172818357244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 19
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d66b759f917060d0800000000000000
+      internalID: -3431617985834686761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 19
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aa050da3ce96ad0800000000000000
+      internalID: -2708373963539436950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 19
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23d0f186acde9940800000000000000
+      internalID: 5304920018791748395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 19
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cce7492d0d737a0800000000000000
+      internalID: -6397415142803452835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crouch0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 19
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979aabbb4ee1f9f50800000000000000
+      internalID: 6890259922651097465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_crouch0001-sheet_0: 7169779248346979984
+      Wizard_crouch0001-sheet_1: -1468376732703299732
+      Wizard_crouch0001-sheet_10: -6397415142803452835
+      Wizard_crouch0001-sheet_11: 6890259922651097465
+      Wizard_crouch0001-sheet_2: -4226531459517810471
+      Wizard_crouch0001-sheet_3: -3683442816429643600
+      Wizard_crouch0001-sheet_4: 7566512377108458317
+      Wizard_crouch0001-sheet_5: -3993844639993871603
+      Wizard_crouch0001-sheet_6: -1019081172818357244
+      Wizard_crouch0001-sheet_7: -3431617985834686761
+      Wizard_crouch0001-sheet_8: -2708373963539436950
+      Wizard_crouch0001-sheet_9: 5304920018791748395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

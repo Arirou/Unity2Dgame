@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 8798f70e27d775e4e9beee771e579e20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3071935359810637035
+    second: Archer_jump_hang0001-sheet_0
+  - first:
+      213: -3912031340280259006
+    second: Archer_jump_hang0001-sheet_1
+  - first:
+      213: -6428344177945096606
+    second: Archer_jump_hang0001-sheet_2
+  - first:
+      213: -303989323110342860
+    second: Archer_jump_hang0001-sheet_3
+  - first:
+      213: 8832675857690493656
+    second: Archer_jump_hang0001-sheet_4
+  - first:
+      213: -783925149200202921
+    second: Archer_jump_hang0001-sheet_5
+  - first:
+      213: 4417998826352500051
+    second: Archer_jump_hang0001-sheet_6
+  - first:
+      213: -6397248733544460639
+    second: Archer_jump_hang0001-sheet_7
+  - first:
+      213: 2991242108549578420
+    second: Archer_jump_hang0001-sheet_8
+  - first:
+      213: -5456693675922963624
+    second: Archer_jump_hang0001-sheet_9
+  - first:
+      213: 1296820601239210658
+    second: Archer_jump_hang0001-sheet_10
+  - first:
+      213: 2025906533387347911
+    second: Archer_jump_hang0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 25
+        width: 59
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec89761fe4b1aa20800000000000000
+      internalID: 3071935359810637035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 31
+        width: 49
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e566c093ca5b9c0800000000000000
+      internalID: -3912031340280259006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 29
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec1ab670fe9c6a0800000000000000
+      internalID: -6428344177945096606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 24
+        width: 52
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f1f7c325308cbf0800000000000000
+      internalID: -303989323110342860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 21
+        width: 54
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d28fc125e7f39a70800000000000000
+      internalID: 8832675857690493656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 22
+        width: 47
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7534d6fea30fe15f0800000000000000
+      internalID: -783925149200202921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 23
+        width: 53
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d55d66682ef4d30800000000000000
+      internalID: 4417998826352500051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 22
+        width: 53
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aec341cb286837a0800000000000000
+      internalID: -6397248733544460639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 23
+        width: 55
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beb94579d6038920800000000000000
+      internalID: 2991242108549578420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 23
+        width: 56
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853cd76330ee544b0800000000000000
+      internalID: -5456693675922963624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 23
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa854a477b3ff110800000000000000
+      internalID: 1296820601239210658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_jump_hang0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 23
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c722b622477d1c10800000000000000
+      internalID: 2025906533387347911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_jump_hang0001-sheet_0: 3071935359810637035
+      Archer_jump_hang0001-sheet_1: -3912031340280259006
+      Archer_jump_hang0001-sheet_10: 1296820601239210658
+      Archer_jump_hang0001-sheet_11: 2025906533387347911
+      Archer_jump_hang0001-sheet_2: -6428344177945096606
+      Archer_jump_hang0001-sheet_3: -303989323110342860
+      Archer_jump_hang0001-sheet_4: 8832675857690493656
+      Archer_jump_hang0001-sheet_5: -783925149200202921
+      Archer_jump_hang0001-sheet_6: 4417998826352500051
+      Archer_jump_hang0001-sheet_7: -6397248733544460639
+      Archer_jump_hang0001-sheet_8: 2991242108549578420
+      Archer_jump_hang0001-sheet_9: -5456693675922963624
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

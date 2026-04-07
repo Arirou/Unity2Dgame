@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 3d77b25ccbbafcb4a8fab80c57f19e5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7663005034843134219
+    second: knight_walk_front0001-sheet_0
+  - first:
+      213: 3758975641458403447
+    second: knight_walk_front0001-sheet_1
+  - first:
+      213: -5755927646084534866
+    second: knight_walk_front0001-sheet_2
+  - first:
+      213: -237950239113309093
+    second: knight_walk_front0001-sheet_3
+  - first:
+      213: -5621699752460400306
+    second: knight_walk_front0001-sheet_4
+  - first:
+      213: 6760312557823041324
+    second: knight_walk_front0001-sheet_5
+  - first:
+      213: -3526034362864899871
+    second: knight_walk_front0001-sheet_6
+  - first:
+      213: -7181542139622729074
+    second: knight_walk_front0001-sheet_7
+  - first:
+      213: 1297005433165577871
+    second: knight_walk_front0001-sheet_8
+  - first:
+      213: -5561418465093234419
+    second: knight_walk_front0001-sheet_9
+  - first:
+      213: -7872715235224923020
+    second: knight_walk_front0001-sheet_10
+  - first:
+      213: -5232822630218978580
+    second: knight_walk_front0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09dad59a76785a60800000000000000
+      internalID: 7663005034843134219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77869741e609a2430800000000000000
+      internalID: 3758975641458403447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 19
+        width: 44
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eade7465d46de10b0800000000000000
+      internalID: -5755927646084534866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 19
+        width: 44
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b549e6ba481a2bcf0800000000000000
+      internalID: -237950239113309093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 19
+        width: 42
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4942b43cd5bbf1b0800000000000000
+      internalID: -5621699752460400306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 19
+        width: 41
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f97a3247471dd50800000000000000
+      internalID: 6760312557823041324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 19
+        width: 41
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8ed9fbd62011fc0800000000000000
+      internalID: -3526034362864899871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ad9443979065c90800000000000000
+      internalID: -7181542139622729074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ef593d193eff110800000000000000
+      internalID: 1297005433165577871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01d1d42f5fd1d2b0800000000000000
+      internalID: -5561418465093234419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 19
+        width: 44
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474dc9a743f7eb290800000000000000
+      internalID: -7872715235224923020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_walk_front0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 19
+        width: 44
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea2c21ea874167b0800000000000000
+      internalID: -5232822630218978580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_walk_front0001-sheet_0: 7663005034843134219
+      knight_walk_front0001-sheet_1: 3758975641458403447
+      knight_walk_front0001-sheet_10: -7872715235224923020
+      knight_walk_front0001-sheet_11: -5232822630218978580
+      knight_walk_front0001-sheet_2: -5755927646084534866
+      knight_walk_front0001-sheet_3: -237950239113309093
+      knight_walk_front0001-sheet_4: -5621699752460400306
+      knight_walk_front0001-sheet_5: 6760312557823041324
+      knight_walk_front0001-sheet_6: -3526034362864899871
+      knight_walk_front0001-sheet_7: -7181542139622729074
+      knight_walk_front0001-sheet_8: 1297005433165577871
+      knight_walk_front0001-sheet_9: -5561418465093234419
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

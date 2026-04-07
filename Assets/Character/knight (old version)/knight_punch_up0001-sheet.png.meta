@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 2d284075ebf04d04dbf7e2fc00ce508f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5210249951376337320
+    second: knight_punch_up0001-sheet_0
+  - first:
+      213: -7870321201359226231
+    second: knight_punch_up0001-sheet_1
+  - first:
+      213: -3185194780143890592
+    second: knight_punch_up0001-sheet_2
+  - first:
+      213: 5562958829060961307
+    second: knight_punch_up0001-sheet_3
+  - first:
+      213: -6146558235996693911
+    second: knight_punch_up0001-sheet_4
+  - first:
+      213: 577346865654596403
+    second: knight_punch_up0001-sheet_5
+  - first:
+      213: -4515020254226318455
+    second: knight_punch_up0001-sheet_6
+  - first:
+      213: -5853937582236291264
+    second: knight_punch_up0001-sheet_7
+  - first:
+      213: 1912963096301900852
+    second: knight_punch_up0001-sheet_8
+  - first:
+      213: 6662176356726019535
+    second: knight_punch_up0001-sheet_9
+  - first:
+      213: 7212746182125465865
+    second: knight_punch_up0001-sheet_10
+  - first:
+      213: -294391196844380411
+    second: knight_punch_up0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 19
+        width: 44
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a968c6c9b68e4840800000000000000
+      internalID: 5210249951376337320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 19
+        width: 49
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98af1cce09007c290800000000000000
+      internalID: -7870321201359226231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 19
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f481d293aebc3d0800000000000000
+      internalID: -3185194780143890592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 19
+        width: 47
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b143d4ac499933d40800000000000000
+      internalID: 5562958829060961307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 24
+        width: 42
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a5a28a9d903baa0800000000000000
+      internalID: -6146558235996693911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 22
+        width: 46
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33307875ae5230800800000000000000
+      internalID: 577346865654596403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 19
+        width: 43
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b7529100d6751c0800000000000000
+      internalID: -4515020254226318455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 19
+        width: 46
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f2f71d8c2a2cea0800000000000000
+      internalID: -5853937582236291264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 19
+        width: 47
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434918ffcc53c8a10800000000000000
+      internalID: 1912963096301900852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 19
+        width: 49
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc519a5491ec47c50800000000000000
+      internalID: 6662176356726019535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 19
+        width: 46
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901b4a81072d81460800000000000000
+      internalID: 7212746182125465865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_punch_up0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 19
+        width: 44
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fa61724cc1aebf0800000000000000
+      internalID: -294391196844380411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_punch_up0001-sheet_0: 5210249951376337320
+      knight_punch_up0001-sheet_1: -7870321201359226231
+      knight_punch_up0001-sheet_10: 7212746182125465865
+      knight_punch_up0001-sheet_11: -294391196844380411
+      knight_punch_up0001-sheet_2: -3185194780143890592
+      knight_punch_up0001-sheet_3: 5562958829060961307
+      knight_punch_up0001-sheet_4: -6146558235996693911
+      knight_punch_up0001-sheet_5: 577346865654596403
+      knight_punch_up0001-sheet_6: -4515020254226318455
+      knight_punch_up0001-sheet_7: -5853937582236291264
+      knight_punch_up0001-sheet_8: 1912963096301900852
+      knight_punch_up0001-sheet_9: 6662176356726019535
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

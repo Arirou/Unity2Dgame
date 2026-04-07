@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: d5e46444f4b2bf94c95ff4e00bf36080
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1335464337098955012
+    second: Wizard_punch_up0001-sheet_0
+  - first:
+      213: -8191589654804147024
+    second: Wizard_punch_up0001-sheet_1
+  - first:
+      213: -3769453380861326716
+    second: Wizard_punch_up0001-sheet_2
+  - first:
+      213: -460186652253992249
+    second: Wizard_punch_up0001-sheet_3
+  - first:
+      213: 5385824306171682646
+    second: Wizard_punch_up0001-sheet_4
+  - first:
+      213: -5131258265914587667
+    second: Wizard_punch_up0001-sheet_5
+  - first:
+      213: -6105308528060679653
+    second: Wizard_punch_up0001-sheet_6
+  - first:
+      213: 270491142223092433
+    second: Wizard_punch_up0001-sheet_7
+  - first:
+      213: 1529981205025954258
+    second: Wizard_punch_up0001-sheet_8
+  - first:
+      213: 6016210132461533130
+    second: Wizard_punch_up0001-sheet_9
+  - first:
+      213: 6925291739843595545
+    second: Wizard_punch_up0001-sheet_10
+  - first:
+      213: -7212878606024984699
+    second: Wizard_punch_up0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 19
+        width: 64
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6a301d24a777de0800000000000000
+      internalID: -1335464337098955012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 19
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b452af1c90a15e80800000000000000
+      internalID: -8191589654804147024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 19
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a8d5c1f1630bbc0800000000000000
+      internalID: -3769453380861326716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 19
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca460e8da61d99f0800000000000000
+      internalID: -460186652253992249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 20
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f1700dbaa4eba40800000000000000
+      internalID: 5385824306171682646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 19
+        width: 65
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5cf513bcb1ac8b0800000000000000
+      internalID: -5131258265914587667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 19
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ab7c4bd36954ba0800000000000000
+      internalID: -6105308528060679653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 19
+        width: 66
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dad81fb24af0c300800000000000000
+      internalID: 270491142223092433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 19
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9989ebcc59b3510800000000000000
+      internalID: 1529981205025954258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 19
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7b97f7d3fdd7350800000000000000
+      internalID: 6016210132461533130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 19
+        width: 64
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d035745249b1060800000000000000
+      internalID: 6925291739843595545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_punch_up0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 19
+        width: 64
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587bddf8f15b6eb90800000000000000
+      internalID: -7212878606024984699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_punch_up0001-sheet_0: -1335464337098955012
+      Wizard_punch_up0001-sheet_1: -8191589654804147024
+      Wizard_punch_up0001-sheet_10: 6925291739843595545
+      Wizard_punch_up0001-sheet_11: -7212878606024984699
+      Wizard_punch_up0001-sheet_2: -3769453380861326716
+      Wizard_punch_up0001-sheet_3: -460186652253992249
+      Wizard_punch_up0001-sheet_4: 5385824306171682646
+      Wizard_punch_up0001-sheet_5: -5131258265914587667
+      Wizard_punch_up0001-sheet_6: -6105308528060679653
+      Wizard_punch_up0001-sheet_7: 270491142223092433
+      Wizard_punch_up0001-sheet_8: 1529981205025954258
+      Wizard_punch_up0001-sheet_9: 6016210132461533130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

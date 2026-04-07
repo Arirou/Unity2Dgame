@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 89785c431b0917c468022b44e215f8aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6310209887481920603
+    second: Pirate_climb_edge0001-sheet_0
+  - first:
+      213: -3867434132344277418
+    second: Pirate_climb_edge0001-sheet_1
+  - first:
+      213: 3098188499890151470
+    second: Pirate_climb_edge0001-sheet_2
+  - first:
+      213: -530605014031602102
+    second: Pirate_climb_edge0001-sheet_3
+  - first:
+      213: -6119417927075058932
+    second: Pirate_climb_edge0001-sheet_4
+  - first:
+      213: 2363879086661871670
+    second: Pirate_climb_edge0001-sheet_5
+  - first:
+      213: -704990255062610980
+    second: Pirate_climb_edge0001-sheet_6
+  - first:
+      213: 1695618080732723294
+    second: Pirate_climb_edge0001-sheet_7
+  - first:
+      213: -5500426183324923156
+    second: Pirate_climb_edge0001-sheet_8
+  - first:
+      213: 548644249786962305
+    second: Pirate_climb_edge0001-sheet_9
+  - first:
+      213: 6383024473609924510
+    second: Pirate_climb_edge0001-sheet_10
+  - first:
+      213: -5024409315770586143
+    second: Pirate_climb_edge0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 24
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c7481b57e529750800000000000000
+      internalID: 6310209887481920603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 20
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656f56da52d145ac0800000000000000
+      internalID: -3867434132344277418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 21
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e202727960afefa20800000000000000
+      internalID: 3098188499890151470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 28
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eea9e0d89e2a8f0800000000000000
+      internalID: -530605014031602102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 33
+        width: 53
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ba88041d5731ba0800000000000000
+      internalID: -6119417927075058932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 26
+        width: 60
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638a474418f2ec020800000000000000
+      internalID: 2363879086661871670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 32
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb81e4291f5736f0800000000000000
+      internalID: -704990255062610980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 39
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58bdc029ab088710800000000000000
+      internalID: 1695618080732723294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 29
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea09ad578f8aa3b0800000000000000
+      internalID: -5500426183324923156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 19
+        width: 48
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181dc90d90d2d9700800000000000000
+      internalID: 548644249786962305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 19
+        width: 43
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fe426a0fe059850800000000000000
+      internalID: 6383024473609924510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_climb_edge0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 20
+        width: 44
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eba4570956b54ab0800000000000000
+      internalID: -5024409315770586143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pirate_climb_edge0001-sheet_0: 6310209887481920603
+      Pirate_climb_edge0001-sheet_1: -3867434132344277418
+      Pirate_climb_edge0001-sheet_10: 6383024473609924510
+      Pirate_climb_edge0001-sheet_11: -5024409315770586143
+      Pirate_climb_edge0001-sheet_2: 3098188499890151470
+      Pirate_climb_edge0001-sheet_3: -530605014031602102
+      Pirate_climb_edge0001-sheet_4: -6119417927075058932
+      Pirate_climb_edge0001-sheet_5: 2363879086661871670
+      Pirate_climb_edge0001-sheet_6: -704990255062610980
+      Pirate_climb_edge0001-sheet_7: 1695618080732723294
+      Pirate_climb_edge0001-sheet_8: -5500426183324923156
+      Pirate_climb_edge0001-sheet_9: 548644249786962305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

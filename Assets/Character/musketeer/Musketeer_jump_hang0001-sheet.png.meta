@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: b9d7af2dca1abd241b285ee4f7126262
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6740114140814303507
+    second: Musketeer_jump_hang0001-sheet_0
+  - first:
+      213: 7135474355186485402
+    second: Musketeer_jump_hang0001-sheet_1
+  - first:
+      213: -4126285076156085193
+    second: Musketeer_jump_hang0001-sheet_2
+  - first:
+      213: -3495572512602680956
+    second: Musketeer_jump_hang0001-sheet_3
+  - first:
+      213: 7379708903081667953
+    second: Musketeer_jump_hang0001-sheet_4
+  - first:
+      213: -2990943899257511572
+    second: Musketeer_jump_hang0001-sheet_5
+  - first:
+      213: -5774843298588075174
+    second: Musketeer_jump_hang0001-sheet_6
+  - first:
+      213: 1045466206990602046
+    second: Musketeer_jump_hang0001-sheet_7
+  - first:
+      213: 4073596630310645362
+    second: Musketeer_jump_hang0001-sheet_8
+  - first:
+      213: 4700324491420671915
+    second: Musketeer_jump_hang0001-sheet_9
+  - first:
+      213: 1916076202280349311
+    second: Musketeer_jump_hang0001-sheet_10
+  - first:
+      213: -181092057828519352
+    second: Musketeer_jump_hang0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 21
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee1d2b46ed4672a0800000000000000
+      internalID: -6740114140814303507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 27
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98ccc4ee1c460360800000000000000
+      internalID: 7135474355186485402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 24
+        width: 62
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c88b1d59d7cb6c0800000000000000
+      internalID: -4126285076156085193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 19
+        width: 56
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48192b3f15b3d7fc0800000000000000
+      internalID: -3495572512602680956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 19
+        width: 60
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d68f1e52ef96660800000000000000
+      internalID: 7379708903081667953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 21
+        width: 55
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6162adce580e76d0800000000000000
+      internalID: -2990943899257511572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 23
+        width: 60
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bdc1acd92abdfa0800000000000000
+      internalID: -5774843298588075174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 23
+        width: 61
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f8954e9fd328e00800000000000000
+      internalID: 1045466206990602046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 23
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ee4eb6d82588830800000000000000
+      internalID: 4073596630310645362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 23
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf9238b838ea3140800000000000000
+      internalID: 4700324491420671915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 23
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eef777725479a10800000000000000
+      internalID: 1916076202280349311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_jump_hang0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 23
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8429c7d9bb1ac7df0800000000000000
+      internalID: -181092057828519352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_jump_hang0001-sheet_0: -6740114140814303507
+      Musketeer_jump_hang0001-sheet_1: 7135474355186485402
+      Musketeer_jump_hang0001-sheet_10: 1916076202280349311
+      Musketeer_jump_hang0001-sheet_11: -181092057828519352
+      Musketeer_jump_hang0001-sheet_2: -4126285076156085193
+      Musketeer_jump_hang0001-sheet_3: -3495572512602680956
+      Musketeer_jump_hang0001-sheet_4: 7379708903081667953
+      Musketeer_jump_hang0001-sheet_5: -2990943899257511572
+      Musketeer_jump_hang0001-sheet_6: -5774843298588075174
+      Musketeer_jump_hang0001-sheet_7: 1045466206990602046
+      Musketeer_jump_hang0001-sheet_8: 4073596630310645362
+      Musketeer_jump_hang0001-sheet_9: 4700324491420671915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

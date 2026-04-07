@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 2c1e8664d757a824ca5ac943d9b87661
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2974628744113133125
+    second: Archer_swim_surface0001-sheet_0
+  - first:
+      213: -8794147465684474925
+    second: Archer_swim_surface0001-sheet_1
+  - first:
+      213: -1236617322317339089
+    second: Archer_swim_surface0001-sheet_2
+  - first:
+      213: 8235728506780227487
+    second: Archer_swim_surface0001-sheet_3
+  - first:
+      213: -1751380037517334646
+    second: Archer_swim_surface0001-sheet_4
+  - first:
+      213: -8127655808580000472
+    second: Archer_swim_surface0001-sheet_5
+  - first:
+      213: 8336718586945991500
+    second: Archer_swim_surface0001-sheet_6
+  - first:
+      213: -1722630950426302775
+    second: Archer_swim_surface0001-sheet_7
+  - first:
+      213: -3717512378269113535
+    second: Archer_swim_surface0001-sheet_8
+  - first:
+      213: -7539682075315240841
+    second: Archer_swim_surface0001-sheet_9
+  - first:
+      213: -2889918034569866990
+    second: Archer_swim_surface0001-sheet_10
+  - first:
+      213: 557063222718528019
+    second: Archer_swim_surface0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 24
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb96870eaeef7b6d0800000000000000
+      internalID: -2974628744113133125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 24
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3a97d2979e4f580800000000000000
+      internalID: -8794147465684474925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 25
+        width: 50
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f262e24e817a6dee0800000000000000
+      internalID: -1236617322317339089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 25
+        width: 53
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f979131317f2b4270800000000000000
+      internalID: 8235728506780227487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 25
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87a1159229d1b7e0800000000000000
+      internalID: -1751380037517334646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 25
+        width: 56
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825e2f0ba14c43f80800000000000000
+      internalID: -8127655808580000472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 25
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43ff4f8269f1b370800000000000000
+      internalID: 8336718586945991500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 25
+        width: 50
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c62fb8074cf718e0800000000000000
+      internalID: -1722630950426302775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 27
+        width: 47
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e62d203eb86cc0800000000000000
+      internalID: -3717512378269113535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 26
+        width: 47
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7708475791bad5790800000000000000
+      internalID: -7539682075315240841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 25
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211d777ebd2f4e7d0800000000000000
+      internalID: -2889918034569866990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_swim_surface0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 24
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a7293bc061bb700800000000000000
+      internalID: 557063222718528019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_swim_surface0001-sheet_0: -2974628744113133125
+      Archer_swim_surface0001-sheet_1: -8794147465684474925
+      Archer_swim_surface0001-sheet_10: -2889918034569866990
+      Archer_swim_surface0001-sheet_11: 557063222718528019
+      Archer_swim_surface0001-sheet_2: -1236617322317339089
+      Archer_swim_surface0001-sheet_3: 8235728506780227487
+      Archer_swim_surface0001-sheet_4: -1751380037517334646
+      Archer_swim_surface0001-sheet_5: -8127655808580000472
+      Archer_swim_surface0001-sheet_6: 8336718586945991500
+      Archer_swim_surface0001-sheet_7: -1722630950426302775
+      Archer_swim_surface0001-sheet_8: -3717512378269113535
+      Archer_swim_surface0001-sheet_9: -7539682075315240841
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

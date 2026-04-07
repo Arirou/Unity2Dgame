@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 71f0b0c7629769040b279cbc6397a2a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6810698394325141522
+    second: knight_jump_hang0001-sheet_0
+  - first:
+      213: -5742367359852923562
+    second: knight_jump_hang0001-sheet_1
+  - first:
+      213: -4874959696544417154
+    second: knight_jump_hang0001-sheet_2
+  - first:
+      213: 445968440933276455
+    second: knight_jump_hang0001-sheet_3
+  - first:
+      213: -7774772114610669530
+    second: knight_jump_hang0001-sheet_4
+  - first:
+      213: -4694029263513904847
+    second: knight_jump_hang0001-sheet_5
+  - first:
+      213: 1366108598551618887
+    second: knight_jump_hang0001-sheet_6
+  - first:
+      213: -1431295387603330253
+    second: knight_jump_hang0001-sheet_7
+  - first:
+      213: 3899928297942922048
+    second: knight_jump_hang0001-sheet_8
+  - first:
+      213: -1426574350602376717
+    second: knight_jump_hang0001-sheet_9
+  - first:
+      213: -6656708291353576300
+    second: knight_jump_hang0001-sheet_10
+  - first:
+      213: -8422115346017695189
+    second: knight_jump_hang0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 25
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee73ded15e98b71a0800000000000000
+      internalID: -6810698394325141522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 31
+        width: 41
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553b228f430f40b0800000000000000
+      internalID: -5742367359852923562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 28
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7abf111cf9a85cb0800000000000000
+      internalID: -4874959696544417154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 23
+        width: 50
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bdcd62fe5603600800000000000000
+      internalID: 445968440933276455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 21
+        width: 49
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628b40b44f57a1490800000000000000
+      internalID: -7774772114610669530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 23
+        width: 42
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13917fe31457bdeb0800000000000000
+      internalID: -4694029263513904847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 24
+        width: 46
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745a64d488465f210800000000000000
+      internalID: 1366108598551618887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 24
+        width: 49
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b9f35ad64032ce0800000000000000
+      internalID: -1431295387603330253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 24
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043b160df145f1630800000000000000
+      internalID: 3899928297942922048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 24
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f969aabf2ac33ce0800000000000000
+      internalID: -1426574350602376717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 24
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cf878e31f9e93a0800000000000000
+      internalID: -6656708291353576300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_jump_hang0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 24
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2acf3f07b2ae1b80800000000000000
+      internalID: -8422115346017695189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_jump_hang0001-sheet_0: -6810698394325141522
+      knight_jump_hang0001-sheet_1: -5742367359852923562
+      knight_jump_hang0001-sheet_10: -6656708291353576300
+      knight_jump_hang0001-sheet_11: -8422115346017695189
+      knight_jump_hang0001-sheet_2: -4874959696544417154
+      knight_jump_hang0001-sheet_3: 445968440933276455
+      knight_jump_hang0001-sheet_4: -7774772114610669530
+      knight_jump_hang0001-sheet_5: -4694029263513904847
+      knight_jump_hang0001-sheet_6: 1366108598551618887
+      knight_jump_hang0001-sheet_7: -1431295387603330253
+      knight_jump_hang0001-sheet_8: 3899928297942922048
+      knight_jump_hang0001-sheet_9: -1426574350602376717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 27aa66c1020becc45b2438a0fe380633
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5429112218176899775
+    second: knight_fall0001-sheet_0
+  - first:
+      213: -4351009310942828049
+    second: knight_fall0001-sheet_1
+  - first:
+      213: -309197492664360906
+    second: knight_fall0001-sheet_2
+  - first:
+      213: -5650976962614779587
+    second: knight_fall0001-sheet_3
+  - first:
+      213: -566949802243404816
+    second: knight_fall0001-sheet_4
+  - first:
+      213: -1896272194501404146
+    second: knight_fall0001-sheet_5
+  - first:
+      213: -575000332823876117
+    second: knight_fall0001-sheet_6
+  - first:
+      213: -5544745239573545570
+    second: knight_fall0001-sheet_7
+  - first:
+      213: 218574156347800689
+    second: knight_fall0001-sheet_8
+  - first:
+      213: -7702620802703557444
+    second: knight_fall0001-sheet_9
+  - first:
+      213: 5313780625154653020
+    second: knight_fall0001-sheet_10
+  - first:
+      213: -7034643616548268338
+    second: knight_fall0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14535d5c33be7a4b0800000000000000
+      internalID: -5429112218176899775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 27
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9e5d6951c1e93c0800000000000000
+      internalID: -4351009310942828049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 27
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630ac44c48285bbf0800000000000000
+      internalID: -309197492664360906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 27
+        width: 67
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d312e658462b391b0800000000000000
+      internalID: -5650976962614779587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 27
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbcdcf982ac128f0800000000000000
+      internalID: -566949802243404816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 27
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a1b496c761fa5e0800000000000000
+      internalID: -1896272194501404146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 27
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed2d486e303508f0800000000000000
+      internalID: -575000332823876117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 27
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d3e29f49b1d03b0800000000000000
+      internalID: -5544745239573545570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 27
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cf0328908880300800000000000000
+      internalID: 218574156347800689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 27
+        width: 67
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcf15fa03bca1590800000000000000
+      internalID: -7702620802703557444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 27
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b32b033575eb940800000000000000
+      internalID: 5313780625154653020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_fall0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 27
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6db22e6ecef5e90800000000000000
+      internalID: -7034643616548268338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_fall0001-sheet_0: -5429112218176899775
+      knight_fall0001-sheet_1: -4351009310942828049
+      knight_fall0001-sheet_10: 5313780625154653020
+      knight_fall0001-sheet_11: -7034643616548268338
+      knight_fall0001-sheet_2: -309197492664360906
+      knight_fall0001-sheet_3: -5650976962614779587
+      knight_fall0001-sheet_4: -566949802243404816
+      knight_fall0001-sheet_5: -1896272194501404146
+      knight_fall0001-sheet_6: -575000332823876117
+      knight_fall0001-sheet_7: -5544745239573545570
+      knight_fall0001-sheet_8: 218574156347800689
+      knight_fall0001-sheet_9: -7702620802703557444
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

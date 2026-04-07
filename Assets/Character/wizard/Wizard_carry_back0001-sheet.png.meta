@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 52394b5bc7de268418c37fd9360e6fbd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5011707850592687764
+    second: Wizard_carry_back0001-sheet_0
+  - first:
+      213: -8587936305418912725
+    second: Wizard_carry_back0001-sheet_1
+  - first:
+      213: -7116381018408098864
+    second: Wizard_carry_back0001-sheet_2
+  - first:
+      213: 6399191647328348788
+    second: Wizard_carry_back0001-sheet_3
+  - first:
+      213: -5379411309814661048
+    second: Wizard_carry_back0001-sheet_4
+  - first:
+      213: 6299964944102898166
+    second: Wizard_carry_back0001-sheet_5
+  - first:
+      213: 6219062290454031432
+    second: Wizard_carry_back0001-sheet_6
+  - first:
+      213: -6208733090340323725
+    second: Wizard_carry_back0001-sheet_7
+  - first:
+      213: -8444830339202976954
+    second: Wizard_carry_back0001-sheet_8
+  - first:
+      213: 4158575553044480879
+    second: Wizard_carry_back0001-sheet_9
+  - first:
+      213: -4126127003993190489
+    second: Wizard_carry_back0001-sheet_10
+  - first:
+      213: 4909342746742755648
+    second: Wizard_carry_back0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4961d98acb92d8540800000000000000
+      internalID: 5011707850592687764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c33d95e6581d880800000000000000
+      internalID: -8587936305418912725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3e37ffa298d3d90800000000000000
+      internalID: -7116381018408098864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a27ac16ee7ec850800000000000000
+      internalID: 6399191647328348788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84047c14aed7855b0800000000000000
+      internalID: -5379411309814661048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9baaeecb8fd6750800000000000000
+      internalID: 6299964944102898166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 19
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c2a82043c8e4650800000000000000
+      internalID: 6219062290454031432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e3d0d462626d9a0800000000000000
+      internalID: -6208733090340323725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6437d539c8fedca80800000000000000
+      internalID: -8444830339202976954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6307d2be6a36b930800000000000000
+      internalID: 4158575553044480879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afc6dcd95d0db6c0800000000000000
+      internalID: -4126127003993190489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_carry_back0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 19
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0411e34a73d712440800000000000000
+      internalID: 4909342746742755648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_carry_back0001-sheet_0: 5011707850592687764
+      Wizard_carry_back0001-sheet_1: -8587936305418912725
+      Wizard_carry_back0001-sheet_10: -4126127003993190489
+      Wizard_carry_back0001-sheet_11: 4909342746742755648
+      Wizard_carry_back0001-sheet_2: -7116381018408098864
+      Wizard_carry_back0001-sheet_3: 6399191647328348788
+      Wizard_carry_back0001-sheet_4: -5379411309814661048
+      Wizard_carry_back0001-sheet_5: 6299964944102898166
+      Wizard_carry_back0001-sheet_6: 6219062290454031432
+      Wizard_carry_back0001-sheet_7: -6208733090340323725
+      Wizard_carry_back0001-sheet_8: -8444830339202976954
+      Wizard_carry_back0001-sheet_9: 4158575553044480879
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

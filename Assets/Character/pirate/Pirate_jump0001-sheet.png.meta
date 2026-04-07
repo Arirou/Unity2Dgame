@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 7033f9b849ae1524db9b0404dafe3c71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1326135378020927796
+    second: Pirate_jump0001-sheet_0
+  - first:
+      213: 2006075194546229162
+    second: Pirate_jump0001-sheet_1
+  - first:
+      213: -908628006528496231
+    second: Pirate_jump0001-sheet_2
+  - first:
+      213: 9131494711553621064
+    second: Pirate_jump0001-sheet_3
+  - first:
+      213: 8129097436919127583
+    second: Pirate_jump0001-sheet_4
+  - first:
+      213: 7616297506822134313
+    second: Pirate_jump0001-sheet_5
+  - first:
+      213: -3736876158091643325
+    second: Pirate_jump0001-sheet_6
+  - first:
+      213: -6259313932062838576
+    second: Pirate_jump0001-sheet_7
+  - first:
+      213: -4408035834276195356
+    second: Pirate_jump0001-sheet_8
+  - first:
+      213: -5522921277734659171
+    second: Pirate_jump0001-sheet_9
+  - first:
+      213: -1342622064693582320
+    second: Pirate_jump0001-sheet_10
+  - first:
+      213: -4066894206844724356
+    second: Pirate_jump0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 19
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6fbfc56ee989de0800000000000000
+      internalID: -1326135378020927796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 23
+        width: 54
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf86a3c2c207db10800000000000000
+      internalID: 2006075194546229162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 39
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dc5e564a7e363f0800000000000000
+      internalID: -908628006528496231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 41
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cf2863f0699be70800000000000000
+      internalID: 9131494711553621064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 35
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e5a109c0b50d070800000000000000
+      internalID: 8129097436919127583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 22
+        width: 71
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a93d5ca3682b960800000000000000
+      internalID: 7616297506822134313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 19
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346325bdee2f32cc0800000000000000
+      internalID: -3736876158091643325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 19
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0bdbd54237229a0800000000000000
+      internalID: -6259313932062838576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 19
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e356c473c283d2c0800000000000000
+      internalID: -4408035834276195356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 19
+        width: 49
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bdd2e0c54aa53b0800000000000000
+      internalID: -5522921277734659171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 19
+        width: 45
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016665e785c0e5de0800000000000000
+      internalID: -1342622064693582320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_jump0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 19
+        width: 44
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b1de5244d7f87c0800000000000000
+      internalID: -4066894206844724356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pirate_jump0001-sheet_0: -1326135378020927796
+      Pirate_jump0001-sheet_1: 2006075194546229162
+      Pirate_jump0001-sheet_10: -1342622064693582320
+      Pirate_jump0001-sheet_11: -4066894206844724356
+      Pirate_jump0001-sheet_2: -908628006528496231
+      Pirate_jump0001-sheet_3: 9131494711553621064
+      Pirate_jump0001-sheet_4: 8129097436919127583
+      Pirate_jump0001-sheet_5: 7616297506822134313
+      Pirate_jump0001-sheet_6: -3736876158091643325
+      Pirate_jump0001-sheet_7: -6259313932062838576
+      Pirate_jump0001-sheet_8: -4408035834276195356
+      Pirate_jump0001-sheet_9: -5522921277734659171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

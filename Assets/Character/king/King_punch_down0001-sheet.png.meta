@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 38247046389df094b8fba09660b357e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6306715516956865134
+    second: King_punch_down0001-sheet_0
+  - first:
+      213: 5021558136682884923
+    second: King_punch_down0001-sheet_1
+  - first:
+      213: -3397352438774238123
+    second: King_punch_down0001-sheet_2
+  - first:
+      213: -5069291117077676040
+    second: King_punch_down0001-sheet_3
+  - first:
+      213: 1733257650230988408
+    second: King_punch_down0001-sheet_4
+  - first:
+      213: -8724978229074842793
+    second: King_punch_down0001-sheet_5
+  - first:
+      213: -4148322083215706137
+    second: King_punch_down0001-sheet_6
+  - first:
+      213: -2175971612529096634
+    second: King_punch_down0001-sheet_7
+  - first:
+      213: 3181756382656319805
+    second: King_punch_down0001-sheet_8
+  - first:
+      213: 5322209128082246981
+    second: King_punch_down0001-sheet_9
+  - first:
+      213: -2024605186691764313
+    second: King_punch_down0001-sheet_10
+  - first:
+      213: 8600325699350192004
+    second: King_punch_down0001-sheet_11
+  - first:
+      213: -2720608022420922801
+    second: King_punch_down0001-sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 19
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6278a72954f58750800000000000000
+      internalID: 6306715516956865134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 19
+        width: 54
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fa4fb158820b540800000000000000
+      internalID: 5021558136682884923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 19
+        width: 50
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554fd06f4fd2ad0d0800000000000000
+      internalID: -3397352438774238123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 19
+        width: 55
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffba87569246a9b0800000000000000
+      internalID: -5069291117077676040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 19
+        width: 51
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e0f3256a4cd0810800000000000000
+      internalID: 1733257650230988408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 19
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b2afe0786aae680800000000000000
+      internalID: -8724978229074842793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 19
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7f4084b033e66c0800000000000000
+      internalID: -4148322083215706137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 19
+        width: 49
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6488ed1e8556dc1e0800000000000000
+      internalID: -2175971612529096634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 19
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31df06829ed72c20800000000000000
+      internalID: 3181756382656319805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 19
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d0fa3f0094cd940800000000000000
+      internalID: 5322209128082246981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 19
+        width: 51
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afe2dc3f4827e3e0800000000000000
+      internalID: -2024605186691764313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 19
+        width: 48
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5e6638ae7a5770800000000000000
+      internalID: 8600325699350192004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_punch_down0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 19
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ed5820b657e3ad0800000000000000
+      internalID: -2720608022420922801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      King_punch_down0001-sheet_0: 6306715516956865134
+      King_punch_down0001-sheet_1: 5021558136682884923
+      King_punch_down0001-sheet_10: -2024605186691764313
+      King_punch_down0001-sheet_11: 8600325699350192004
+      King_punch_down0001-sheet_12: -2720608022420922801
+      King_punch_down0001-sheet_2: -3397352438774238123
+      King_punch_down0001-sheet_3: -5069291117077676040
+      King_punch_down0001-sheet_4: 1733257650230988408
+      King_punch_down0001-sheet_5: -8724978229074842793
+      King_punch_down0001-sheet_6: -4148322083215706137
+      King_punch_down0001-sheet_7: -2175971612529096634
+      King_punch_down0001-sheet_8: 3181756382656319805
+      King_punch_down0001-sheet_9: 5322209128082246981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

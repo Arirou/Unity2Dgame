@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: a6df021bcb96a574f9e4ecd0f294b7e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -985029228738524756
+    second: Musketeer_pull0001-sheet_0
+  - first:
+      213: 2459267027843999759
+    second: Musketeer_pull0001-sheet_1
+  - first:
+      213: -5692285324087753533
+    second: Musketeer_pull0001-sheet_2
+  - first:
+      213: -3656520176888313975
+    second: Musketeer_pull0001-sheet_3
+  - first:
+      213: -281822196277523402
+    second: Musketeer_pull0001-sheet_4
+  - first:
+      213: 2331224158523687890
+    second: Musketeer_pull0001-sheet_5
+  - first:
+      213: 3157846422296189291
+    second: Musketeer_pull0001-sheet_6
+  - first:
+      213: -4806616724629620435
+    second: Musketeer_pull0001-sheet_7
+  - first:
+      213: -4410102021430415505
+    second: Musketeer_pull0001-sheet_8
+  - first:
+      213: 4079819101869924945
+    second: Musketeer_pull0001-sheet_9
+  - first:
+      213: -1263358794448803116
+    second: Musketeer_pull0001-sheet_10
+  - first:
+      213: 5053787908702499173
+    second: Musketeer_pull0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 19
+        width: 56
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9c9a7a2297452f0800000000000000
+      internalID: -985029228738524756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 19
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08e8720552112220800000000000000
+      internalID: 2459267027843999759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 19
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4849128a0f001b0800000000000000
+      internalID: -5692285324087753533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 19
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987068ea54e614dc0800000000000000
+      internalID: -3656520176888313975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 19
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cce05a434c61cf0800000000000000
+      internalID: -281822196277523402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 19
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d30d94550c2a5020800000000000000
+      internalID: 2331224158523687890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 19
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69d330179ce2db20800000000000000
+      internalID: 3157846422296189291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 19
+        width: 64
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29fff43e877b4db0800000000000000
+      internalID: -4806616724629620435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 19
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f6865c39b2cc2c0800000000000000
+      internalID: -4410102021430415505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 19
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1526fca7bdd6e9830800000000000000
+      internalID: 4079819101869924945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 19
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da6309bed5a77ee0800000000000000
+      internalID: -1263358794448803116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_pull0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 19
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561706ca359a22640800000000000000
+      internalID: 5053787908702499173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_pull0001-sheet_0: -985029228738524756
+      Musketeer_pull0001-sheet_1: 2459267027843999759
+      Musketeer_pull0001-sheet_10: -1263358794448803116
+      Musketeer_pull0001-sheet_11: 5053787908702499173
+      Musketeer_pull0001-sheet_2: -5692285324087753533
+      Musketeer_pull0001-sheet_3: -3656520176888313975
+      Musketeer_pull0001-sheet_4: -281822196277523402
+      Musketeer_pull0001-sheet_5: 2331224158523687890
+      Musketeer_pull0001-sheet_6: 3157846422296189291
+      Musketeer_pull0001-sheet_7: -4806616724629620435
+      Musketeer_pull0001-sheet_8: -4410102021430415505
+      Musketeer_pull0001-sheet_9: 4079819101869924945
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

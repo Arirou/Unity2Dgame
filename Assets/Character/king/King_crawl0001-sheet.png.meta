@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 151cc5d301c82c24391badb95a0a2530
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8968927431004549606
+    second: King_crawl0001-sheet_0
+  - first:
+      213: 4155696799257381472
+    second: King_crawl0001-sheet_1
+  - first:
+      213: 6512064886963457956
+    second: King_crawl0001-sheet_2
+  - first:
+      213: 3572374637643509753
+    second: King_crawl0001-sheet_3
+  - first:
+      213: 7708075350184514363
+    second: King_crawl0001-sheet_4
+  - first:
+      213: -7130196493058964175
+    second: King_crawl0001-sheet_5
+  - first:
+      213: -5697082701772264730
+    second: King_crawl0001-sheet_6
+  - first:
+      213: 42191916745310188
+    second: King_crawl0001-sheet_7
+  - first:
+      213: 988461532457978145
+    second: King_crawl0001-sheet_8
+  - first:
+      213: -8038250276237848114
+    second: King_crawl0001-sheet_9
+  - first:
+      213: -3281759473686162212
+    second: King_crawl0001-sheet_10
+  - first:
+      213: -6577343210475202478
+    second: King_crawl0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e87ba5508f78380800000000000000
+      internalID: -8968927431004549606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 19
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ac6f998300ca930800000000000000
+      internalID: 4155696799257381472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 19
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af40c523808f5a50800000000000000
+      internalID: 6512064886963457956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 19
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff2b514ecf939130800000000000000
+      internalID: 3572374637643509753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 19
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3351bd11b598fa60800000000000000
+      internalID: 7708075350184514363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 19
+        width: 55
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1350c7421147c0d90800000000000000
+      internalID: -7130196493058964175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 19
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea67d89775efe0b0800000000000000
+      internalID: -5697082701772264730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 19
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef3ff12355e59000800000000000000
+      internalID: 42191916745310188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 19
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129cb44d688b7bd00800000000000000
+      internalID: 988461532457978145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 19
+        width: 55
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1582556f5627090800000000000000
+      internalID: -8038250276237848114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 19
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4d9ac6529d472d0800000000000000
+      internalID: -3281759473686162212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_crawl0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 19
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2585cc5c23598b4a0800000000000000
+      internalID: -6577343210475202478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      King_crawl0001-sheet_0: -8968927431004549606
+      King_crawl0001-sheet_1: 4155696799257381472
+      King_crawl0001-sheet_10: -3281759473686162212
+      King_crawl0001-sheet_11: -6577343210475202478
+      King_crawl0001-sheet_2: 6512064886963457956
+      King_crawl0001-sheet_3: 3572374637643509753
+      King_crawl0001-sheet_4: 7708075350184514363
+      King_crawl0001-sheet_5: -7130196493058964175
+      King_crawl0001-sheet_6: -5697082701772264730
+      King_crawl0001-sheet_7: 42191916745310188
+      King_crawl0001-sheet_8: 988461532457978145
+      King_crawl0001-sheet_9: -8038250276237848114
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

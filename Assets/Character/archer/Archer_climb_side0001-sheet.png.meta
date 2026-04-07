@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 96ec526b5f0a42c4d84a318082fd3a3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4645445102710293917
+    second: Archer_climb_side0001-sheet_0
+  - first:
+      213: 5472327508550936829
+    second: Archer_climb_side0001-sheet_1
+  - first:
+      213: -2735120309460864561
+    second: Archer_climb_side0001-sheet_2
+  - first:
+      213: 8720549371484007
+    second: Archer_climb_side0001-sheet_3
+  - first:
+      213: 609031512425354740
+    second: Archer_climb_side0001-sheet_4
+  - first:
+      213: -6628216283461800419
+    second: Archer_climb_side0001-sheet_5
+  - first:
+      213: -1644259167138555141
+    second: Archer_climb_side0001-sheet_6
+  - first:
+      213: 4861122836060290703
+    second: Archer_climb_side0001-sheet_7
+  - first:
+      213: -1982258068572561234
+    second: Archer_climb_side0001-sheet_8
+  - first:
+      213: 3863491698438583452
+    second: Archer_climb_side0001-sheet_9
+  - first:
+      213: 7790966186055848315
+    second: Archer_climb_side0001-sheet_10
+  - first:
+      213: -5287814043667184497
+    second: Archer_climb_side0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 22
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9500a255bfe77040800000000000000
+      internalID: 4645445102710293917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 25
+        width: 54
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8e6c910ec91fb40800000000000000
+      internalID: 5472327508550936829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 28
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1f0a0e196ea0ad0800000000000000
+      internalID: -2735120309460864561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 29
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767988f1b4bfe1000800000000000000
+      internalID: 8720549371484007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 25
+        width: 55
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5d12b0fe6b37800800000000000000
+      internalID: 609031512425354740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 22
+        width: 54
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1eacc17868d304a0800000000000000
+      internalID: -6628216283461800419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 23
+        width: 53
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad608cffa6e29e0800000000000000
+      internalID: -1644259167138555141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 26
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eb9ecc67d267340800000000000000
+      internalID: 4861122836060290703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 29
+        width: 53
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0a4910aca9d74e0800000000000000
+      internalID: -1982258068572561234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 25
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c943a16ea31ed9530800000000000000
+      internalID: 3863491698438583452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 22
+        width: 54
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7150f8c7721f1c60800000000000000
+      internalID: 7790966186055848315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_climb_side0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 20
+        width: 54
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8445e0b429ed96b0800000000000000
+      internalID: -5287814043667184497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_climb_side0001-sheet_0: 4645445102710293917
+      Archer_climb_side0001-sheet_1: 5472327508550936829
+      Archer_climb_side0001-sheet_10: 7790966186055848315
+      Archer_climb_side0001-sheet_11: -5287814043667184497
+      Archer_climb_side0001-sheet_2: -2735120309460864561
+      Archer_climb_side0001-sheet_3: 8720549371484007
+      Archer_climb_side0001-sheet_4: 609031512425354740
+      Archer_climb_side0001-sheet_5: -6628216283461800419
+      Archer_climb_side0001-sheet_6: -1644259167138555141
+      Archer_climb_side0001-sheet_7: 4861122836060290703
+      Archer_climb_side0001-sheet_8: -1982258068572561234
+      Archer_climb_side0001-sheet_9: 3863491698438583452
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

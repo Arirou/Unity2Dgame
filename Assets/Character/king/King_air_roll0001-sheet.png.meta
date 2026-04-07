@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 471d58a0e5144ee4685c1a7bb6e0c62a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1919789488071462983
+    second: King_air_roll0001-sheet_0
+  - first:
+      213: 5579402241719166378
+    second: King_air_roll0001-sheet_1
+  - first:
+      213: -6257261723863421933
+    second: King_air_roll0001-sheet_2
+  - first:
+      213: 1816820919874128571
+    second: King_air_roll0001-sheet_3
+  - first:
+      213: 3820081449757135975
+    second: King_air_roll0001-sheet_4
+  - first:
+      213: -8013122381160656654
+    second: King_air_roll0001-sheet_5
+  - first:
+      213: 4677696749421653194
+    second: King_air_roll0001-sheet_6
+  - first:
+      213: -1404607069478728175
+    second: King_air_roll0001-sheet_7
+  - first:
+      213: 2463773389719384787
+    second: King_air_roll0001-sheet_8
+  - first:
+      213: -4555724599459523635
+    second: King_air_roll0001-sheet_9
+  - first:
+      213: 1014440163833954062
+    second: King_air_roll0001-sheet_10
+  - first:
+      213: 5828973275771395260
+    second: King_air_roll0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 26
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74057003e5674aa10800000000000000
+      internalID: 1919789488071462983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 40
+        width: 101
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa560b427c40e6d40800000000000000
+      internalID: 5579402241719166378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 25
+        width: 95
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ce8725d9db929a0800000000000000
+      internalID: -6257261723863421933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 24
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba889d2005a63910800000000000000
+      internalID: 1816820919874128571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 19
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76455d1c6d7a30530800000000000000
+      internalID: 3820081449757135975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 19
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0df2156ababc090800000000000000
+      internalID: -8013122381160656654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 24
+        width: 69
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acce64cf8648ae040800000000000000
+      internalID: 4677696749421653194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 30
+        width: 59
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ec7beef45d18ce0800000000000000
+      internalID: -1404607069478728175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 27
+        width: 54
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2b84528d4113220800000000000000
+      internalID: 2463773389719384787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 19
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3d4b23d90d6c0c0800000000000000
+      internalID: -4555724599459523635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 19
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f363b44f3041e00800000000000000
+      internalID: 1014440163833954062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_air_roll0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 19
+        width: 43
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc5993af4ca4e050800000000000000
+      internalID: 5828973275771395260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      King_air_roll0001-sheet_0: 1919789488071462983
+      King_air_roll0001-sheet_1: 5579402241719166378
+      King_air_roll0001-sheet_10: 1014440163833954062
+      King_air_roll0001-sheet_11: 5828973275771395260
+      King_air_roll0001-sheet_2: -6257261723863421933
+      King_air_roll0001-sheet_3: 1816820919874128571
+      King_air_roll0001-sheet_4: 3820081449757135975
+      King_air_roll0001-sheet_5: -8013122381160656654
+      King_air_roll0001-sheet_6: 4677696749421653194
+      King_air_roll0001-sheet_7: -1404607069478728175
+      King_air_roll0001-sheet_8: 2463773389719384787
+      King_air_roll0001-sheet_9: -4555724599459523635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

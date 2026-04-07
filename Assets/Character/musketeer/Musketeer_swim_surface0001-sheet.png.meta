@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 3fa03ca0a52450543a3c61c4192f7c61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5983748143603231415
+    second: Musketeer_swim_surface0001-sheet_0
+  - first:
+      213: -383568583973439908
+    second: Musketeer_swim_surface0001-sheet_1
+  - first:
+      213: 5640711759752281574
+    second: Musketeer_swim_surface0001-sheet_2
+  - first:
+      213: -1614527994176529142
+    second: Musketeer_swim_surface0001-sheet_3
+  - first:
+      213: 4180561200997929686
+    second: Musketeer_swim_surface0001-sheet_4
+  - first:
+      213: 1546045795965703773
+    second: Musketeer_swim_surface0001-sheet_5
+  - first:
+      213: -2695592817589207891
+    second: Musketeer_swim_surface0001-sheet_6
+  - first:
+      213: -2526259277217243902
+    second: Musketeer_swim_surface0001-sheet_7
+  - first:
+      213: 5573467528134051936
+    second: Musketeer_swim_surface0001-sheet_8
+  - first:
+      213: 6778865340301817724
+    second: Musketeer_swim_surface0001-sheet_9
+  - first:
+      213: 8251221030303400435
+    second: Musketeer_swim_surface0001-sheet_10
+  - first:
+      213: -5340423703669324223
+    second: Musketeer_swim_surface0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 20
+        width: 56
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945502344c475fca0800000000000000
+      internalID: -5983748143603231415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 20
+        width: 56
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c567345b76a4daaf0800000000000000
+      internalID: -383568583973439908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 22
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed3760b575d74e40800000000000000
+      internalID: 5640711759752281574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 23
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d1f2be75b0899e0800000000000000
+      internalID: -1614527994176529142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 23
+        width: 62
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d213434346540a30800000000000000
+      internalID: 4180561200997929686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 22
+        width: 63
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56950bc578a47510800000000000000
+      internalID: 1546045795965703773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 22
+        width: 61
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac30804d94579ad0800000000000000
+      internalID: -2695592817589207891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 22
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d5ee2729ce0fcd0800000000000000
+      internalID: -2526259277217243902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 22
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068ca95ff2fe85d40800000000000000
+      internalID: 5573467528134051936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 21
+        width: 56
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77b5ec6c1e531e50800000000000000
+      internalID: 6778865340301817724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 20
+        width: 56
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1877a6fc9328270800000000000000
+      internalID: 8251221030303400435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_swim_surface0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 19
+        width: 56
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146c6b0bfe003e5b0800000000000000
+      internalID: -5340423703669324223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_swim_surface0001-sheet_0: -5983748143603231415
+      Musketeer_swim_surface0001-sheet_1: -383568583973439908
+      Musketeer_swim_surface0001-sheet_10: 8251221030303400435
+      Musketeer_swim_surface0001-sheet_11: -5340423703669324223
+      Musketeer_swim_surface0001-sheet_2: 5640711759752281574
+      Musketeer_swim_surface0001-sheet_3: -1614527994176529142
+      Musketeer_swim_surface0001-sheet_4: 4180561200997929686
+      Musketeer_swim_surface0001-sheet_5: 1546045795965703773
+      Musketeer_swim_surface0001-sheet_6: -2695592817589207891
+      Musketeer_swim_surface0001-sheet_7: -2526259277217243902
+      Musketeer_swim_surface0001-sheet_8: 5573467528134051936
+      Musketeer_swim_surface0001-sheet_9: 6778865340301817724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

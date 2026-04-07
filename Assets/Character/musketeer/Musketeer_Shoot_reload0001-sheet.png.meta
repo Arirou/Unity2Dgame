@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 489dad084f6b4f847bdd7547309c93ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3791983661099877031
+    second: Musketeer_Shoot_reload0001-sheet_0
+  - first:
+      213: 886157663871740049
+    second: Musketeer_Shoot_reload0001-sheet_1
+  - first:
+      213: 3481613967708115177
+    second: Musketeer_Shoot_reload0001-sheet_2
+  - first:
+      213: 7340315042788360932
+    second: Musketeer_Shoot_reload0001-sheet_3
+  - first:
+      213: 3427498942342643740
+    second: Musketeer_Shoot_reload0001-sheet_4
+  - first:
+      213: -1417553527004941924
+    second: Musketeer_Shoot_reload0001-sheet_5
+  - first:
+      213: 2249202375112540485
+    second: Musketeer_Shoot_reload0001-sheet_6
+  - first:
+      213: 2215469692499038664
+    second: Musketeer_Shoot_reload0001-sheet_7
+  - first:
+      213: 2516550584066379546
+    second: Musketeer_Shoot_reload0001-sheet_8
+  - first:
+      213: -3281004617447191824
+    second: Musketeer_Shoot_reload0001-sheet_9
+  - first:
+      213: 7044592170413776631
+    second: Musketeer_Shoot_reload0001-sheet_10
+  - first:
+      213: -3268327504557190488
+    second: Musketeer_Shoot_reload0001-sheet_11
+  - first:
+      213: 6902154704825433721
+    second: Musketeer_Shoot_reload0001-sheet_12
+  - first:
+      213: -7089333765699058008
+    second: Musketeer_Shoot_reload0001-sheet_13
+  - first:
+      213: -2158433889532333742
+    second: Musketeer_Shoot_reload0001-sheet_14
+  - first:
+      213: 475454575434218229
+    second: Musketeer_Shoot_reload0001-sheet_15
+  - first:
+      213: -7426271281217148724
+    second: Musketeer_Shoot_reload0001-sheet_16
+  - first:
+      213: -6202802877408571932
+    second: Musketeer_Shoot_reload0001-sheet_17
+  - first:
+      213: 2675489299289588496
+    second: Musketeer_Shoot_reload0001-sheet_18
+  - first:
+      213: 2297540906471666902
+    second: Musketeer_Shoot_reload0001-sheet_19
+  - first:
+      213: -4306194264177028724
+    second: Musketeer_Shoot_reload0001-sheet_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 19
+        width: 74
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d7e0673fa206bc0800000000000000
+      internalID: -3791983661099877031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 19
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198a01243b34c4c00800000000000000
+      internalID: 886157663871740049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 19
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0d74e057d215030800000000000000
+      internalID: 3481613967708115177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 19
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e24bd804a90ed560800000000000000
+      internalID: 7340315042788360932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 19
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c104c5ed02ce09f20800000000000000
+      internalID: 3427498942342643740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 19
+        width: 76
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91b4c4e396d35ce0800000000000000
+      internalID: -1417553527004941924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 19
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5414c84b4a5c63f10800000000000000
+      internalID: 2249202375112540485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 19
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c19c0082fdeebe10800000000000000
+      internalID: 2215469692499038664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 19
+        width: 67
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f04964c659ce220800000000000000
+      internalID: 2516550584066379546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 19
+        width: 60
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fac4a61fa78772d0800000000000000
+      internalID: -3281004617447191824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 19
+        width: 63
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fed201514b63c160800000000000000
+      internalID: 7044592170413776631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 19
+        width: 60
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2da31737194a2d0800000000000000
+      internalID: -3268327504557190488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 19
+        width: 61
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e39e5822169cf50800000000000000
+      internalID: 6902154704825433721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 19
+        width: 62
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a643514080ad9d90800000000000000
+      internalID: -7089333765699058008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 19
+        width: 60
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251b24730d3bb02e0800000000000000
+      internalID: -2158433889532333742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 19
+        width: 58
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa3793da67299600800000000000000
+      internalID: 475454575434218229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 19
+        width: 64
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8ed55ad9590f890800000000000000
+      internalID: -7426271281217148724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 19
+        width: 60
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed8a4895a73be9a0800000000000000
+      internalID: -6202802877408571932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 19
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013c384a75f312520800000000000000
+      internalID: 2675489299289588496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2453
+        y: 19
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d43c23184182ef10800000000000000
+      internalID: 2297540906471666902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_Shoot_reload0001-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 19
+        width: 81
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8157e5c1235d34c0800000000000000
+      internalID: -4306194264177028724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_Shoot_reload0001-sheet_0: -3791983661099877031
+      Musketeer_Shoot_reload0001-sheet_1: 886157663871740049
+      Musketeer_Shoot_reload0001-sheet_10: 7044592170413776631
+      Musketeer_Shoot_reload0001-sheet_11: -3268327504557190488
+      Musketeer_Shoot_reload0001-sheet_12: 6902154704825433721
+      Musketeer_Shoot_reload0001-sheet_13: -7089333765699058008
+      Musketeer_Shoot_reload0001-sheet_14: -2158433889532333742
+      Musketeer_Shoot_reload0001-sheet_15: 475454575434218229
+      Musketeer_Shoot_reload0001-sheet_16: -7426271281217148724
+      Musketeer_Shoot_reload0001-sheet_17: -6202802877408571932
+      Musketeer_Shoot_reload0001-sheet_18: 2675489299289588496
+      Musketeer_Shoot_reload0001-sheet_19: 2297540906471666902
+      Musketeer_Shoot_reload0001-sheet_2: 3481613967708115177
+      Musketeer_Shoot_reload0001-sheet_20: -4306194264177028724
+      Musketeer_Shoot_reload0001-sheet_3: 7340315042788360932
+      Musketeer_Shoot_reload0001-sheet_4: 3427498942342643740
+      Musketeer_Shoot_reload0001-sheet_5: -1417553527004941924
+      Musketeer_Shoot_reload0001-sheet_6: 2249202375112540485
+      Musketeer_Shoot_reload0001-sheet_7: 2215469692499038664
+      Musketeer_Shoot_reload0001-sheet_8: 2516550584066379546
+      Musketeer_Shoot_reload0001-sheet_9: -3281004617447191824
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

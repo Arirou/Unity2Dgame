@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 51bd7884932a00d42826c7fb7cae6c29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3031536465215865785
+    second: knight_idle02_0001-sheet_0
+  - first:
+      213: -2739652596593010973
+    second: knight_idle02_0001-sheet_1
+  - first:
+      213: 2383185854759625341
+    second: knight_idle02_0001-sheet_2
+  - first:
+      213: 2857078101127367218
+    second: knight_idle02_0001-sheet_3
+  - first:
+      213: -2556784683351289410
+    second: knight_idle02_0001-sheet_4
+  - first:
+      213: -7066558359745301644
+    second: knight_idle02_0001-sheet_5
+  - first:
+      213: 4554515514761495249
+    second: knight_idle02_0001-sheet_6
+  - first:
+      213: -3981582062842827971
+    second: knight_idle02_0001-sheet_7
+  - first:
+      213: -3432962258429845989
+    second: knight_idle02_0001-sheet_8
+  - first:
+      213: -7733384251913820479
+    second: knight_idle02_0001-sheet_9
+  - first:
+      213: 4038033212710956804
+    second: knight_idle02_0001-sheet_10
+  - first:
+      213: 5364211445553112180
+    second: knight_idle02_0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3c5d47a5e221a20800000000000000
+      internalID: 3031536465215865785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6d81c8a7ccaf9d0800000000000000
+      internalID: -2739652596593010973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72eea288e6c21120800000000000000
+      internalID: 2383185854759625341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a8e31456166a720800000000000000
+      internalID: 2857078101127367218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1dfad70e9748cd0800000000000000
+      internalID: -2556784683351289410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47370deac9a8eed90800000000000000
+      internalID: -7066558359745301644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d24d55dab3e43f30800000000000000
+      internalID: 4554515514761495249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3baf2c85349eb8c0800000000000000
+      internalID: -3981582062842827971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 19
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e57fab30bab50d0800000000000000
+      internalID: -3432962258429845989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6a3110fff7da490800000000000000
+      internalID: -7733384251913820479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fadd200d9f90830800000000000000
+      internalID: 4038033212710956804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_idle02_0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 19
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474274093e1817a40800000000000000
+      internalID: 5364211445553112180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_idle02_0001-sheet_0: 3031536465215865785
+      knight_idle02_0001-sheet_1: -2739652596593010973
+      knight_idle02_0001-sheet_10: 4038033212710956804
+      knight_idle02_0001-sheet_11: 5364211445553112180
+      knight_idle02_0001-sheet_2: 2383185854759625341
+      knight_idle02_0001-sheet_3: 2857078101127367218
+      knight_idle02_0001-sheet_4: -2556784683351289410
+      knight_idle02_0001-sheet_5: -7066558359745301644
+      knight_idle02_0001-sheet_6: 4554515514761495249
+      knight_idle02_0001-sheet_7: -3981582062842827971
+      knight_idle02_0001-sheet_8: -3432962258429845989
+      knight_idle02_0001-sheet_9: -7733384251913820479
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

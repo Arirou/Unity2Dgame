@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: fd56e52cf581e914b937afc1aa55acd9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6894143792843947145
+    second: Wizard_climb0001-sheet_0
+  - first:
+      213: 3483762990510501521
+    second: Wizard_climb0001-sheet_1
+  - first:
+      213: 3388359261204103611
+    second: Wizard_climb0001-sheet_2
+  - first:
+      213: 7185643160826474688
+    second: Wizard_climb0001-sheet_3
+  - first:
+      213: -910822126340558881
+    second: Wizard_climb0001-sheet_4
+  - first:
+      213: 3382995891976463078
+    second: Wizard_climb0001-sheet_5
+  - first:
+      213: -7728311572730266863
+    second: Wizard_climb0001-sheet_6
+  - first:
+      213: 3786052773294718585
+    second: Wizard_climb0001-sheet_7
+  - first:
+      213: -8377329909623833761
+    second: Wizard_climb0001-sheet_8
+  - first:
+      213: -3784506993706522119
+    second: Wizard_climb0001-sheet_9
+  - first:
+      213: 3751691632763126531
+    second: Wizard_climb0001-sheet_10
+  - first:
+      213: 6504847071806150135
+    second: Wizard_climb0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 20
+        width: 66
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77382154fb41350a0800000000000000
+      internalID: -6894143792843947145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 24
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ee70b6bffc85030800000000000000
+      internalID: 3483762990510501521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 26
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1c977bbced50f20800000000000000
+      internalID: 3388359261204103611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 27
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0f6c3326888b360800000000000000
+      internalID: 7185643160826474688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 23
+        width: 66
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfa7e11a1c1c53f0800000000000000
+      internalID: -910822126340558881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 20
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2ecd107d0d2fe20800000000000000
+      internalID: 3382995891976463078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 20
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b3fd922958fb490800000000000000
+      internalID: -7728311572730266863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 23
+        width: 66
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e3d1d10f2ca8430800000000000000
+      internalID: 3786052773294718585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 27
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bbd9a05debdbb80800000000000000
+      internalID: -8377329909623833761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 23
+        width: 66
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9242eb0faba7bc0800000000000000
+      internalID: -3784506993706522119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 20
+        width: 66
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303c6a5a9afa01430800000000000000
+      internalID: 3751691632763126531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_climb0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 19
+        width: 66
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5de3992fbd54a50800000000000000
+      internalID: 6504847071806150135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_climb0001-sheet_0: -6894143792843947145
+      Wizard_climb0001-sheet_1: 3483762990510501521
+      Wizard_climb0001-sheet_10: 3751691632763126531
+      Wizard_climb0001-sheet_11: 6504847071806150135
+      Wizard_climb0001-sheet_2: 3388359261204103611
+      Wizard_climb0001-sheet_3: 7185643160826474688
+      Wizard_climb0001-sheet_4: -910822126340558881
+      Wizard_climb0001-sheet_5: 3382995891976463078
+      Wizard_climb0001-sheet_6: -7728311572730266863
+      Wizard_climb0001-sheet_7: 3786052773294718585
+      Wizard_climb0001-sheet_8: -8377329909623833761
+      Wizard_climb0001-sheet_9: -3784506993706522119
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

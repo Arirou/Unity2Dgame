@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: b98a86494d1b05b47b1376c420778d45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5248253382432481256
+    second: Musketeer_climb_edge0001-sheet_0
+  - first:
+      213: 1801542580631347653
+    second: Musketeer_climb_edge0001-sheet_1
+  - first:
+      213: 7785078419771602692
+    second: Musketeer_climb_edge0001-sheet_2
+  - first:
+      213: -8473464390227580412
+    second: Musketeer_climb_edge0001-sheet_3
+  - first:
+      213: 3494581486070386346
+    second: Musketeer_climb_edge0001-sheet_4
+  - first:
+      213: -4074790613400651691
+    second: Musketeer_climb_edge0001-sheet_5
+  - first:
+      213: -6818428666415099592
+    second: Musketeer_climb_edge0001-sheet_6
+  - first:
+      213: 1550162308446332493
+    second: Musketeer_climb_edge0001-sheet_7
+  - first:
+      213: 7288434996362734631
+    second: Musketeer_climb_edge0001-sheet_8
+  - first:
+      213: -6026257062405867823
+    second: Musketeer_climb_edge0001-sheet_9
+  - first:
+      213: -105519329148271519
+    second: Musketeer_climb_edge0001-sheet_10
+  - first:
+      213: 5174666773720640312
+    second: Musketeer_climb_edge0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 20
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810aed8ea557a27b0800000000000000
+      internalID: -5248253382432481256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 19
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1a54e9e6d500910800000000000000
+      internalID: 1801542580631347653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 19
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407bb0f53972a0c60800000000000000
+      internalID: 7785078419771602692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 23
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a209b0805386a80800000000000000
+      internalID: -8473464390227580412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 29
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaec1e3b85f3f7030800000000000000
+      internalID: 3494581486070386346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 22
+        width: 65
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558782ab68f6377c0800000000000000
+      internalID: -4074790613400651691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 29
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831dcf3e0431061a0800000000000000
+      internalID: -6818428666415099592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 36
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46a42b0868438510800000000000000
+      internalID: 1550162308446332493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 26
+        width: 70
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ce9be6309b52560800000000000000
+      internalID: 7288434996362734631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 19
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6fb16512f6e5ca0800000000000000
+      internalID: -6026257062405867823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 19
+        width: 59
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1640e2daabe198ef0800000000000000
+      internalID: -105519329148271519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musketeer_climb_edge0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 19
+        width: 59
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ba2ae930c10d740800000000000000
+      internalID: 5174666773720640312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Musketeer_climb_edge0001-sheet_0: -5248253382432481256
+      Musketeer_climb_edge0001-sheet_1: 1801542580631347653
+      Musketeer_climb_edge0001-sheet_10: -105519329148271519
+      Musketeer_climb_edge0001-sheet_11: 5174666773720640312
+      Musketeer_climb_edge0001-sheet_2: 7785078419771602692
+      Musketeer_climb_edge0001-sheet_3: -8473464390227580412
+      Musketeer_climb_edge0001-sheet_4: 3494581486070386346
+      Musketeer_climb_edge0001-sheet_5: -4074790613400651691
+      Musketeer_climb_edge0001-sheet_6: -6818428666415099592
+      Musketeer_climb_edge0001-sheet_7: 1550162308446332493
+      Musketeer_climb_edge0001-sheet_8: 7288434996362734631
+      Musketeer_climb_edge0001-sheet_9: -6026257062405867823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

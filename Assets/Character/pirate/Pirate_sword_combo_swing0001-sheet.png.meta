@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 5464631b60b13dd41ac833754e3b31db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3134400730786819490
+    second: Pirate_sword_combo_swing0001-sheet_0
+  - first:
+      213: -7358323191304830868
+    second: Pirate_sword_combo_swing0001-sheet_1
+  - first:
+      213: 1445462989299416614
+    second: Pirate_sword_combo_swing0001-sheet_2
+  - first:
+      213: 6281696669902153157
+    second: Pirate_sword_combo_swing0001-sheet_3
+  - first:
+      213: 6259170133650470517
+    second: Pirate_sword_combo_swing0001-sheet_4
+  - first:
+      213: 5823737252655818161
+    second: Pirate_sword_combo_swing0001-sheet_5
+  - first:
+      213: 8487513797455327398
+    second: Pirate_sword_combo_swing0001-sheet_6
+  - first:
+      213: 2219401693544786507
+    second: Pirate_sword_combo_swing0001-sheet_7
+  - first:
+      213: 7744980526544910057
+    second: Pirate_sword_combo_swing0001-sheet_8
+  - first:
+      213: 7262293312041780969
+    second: Pirate_sword_combo_swing0001-sheet_9
+  - first:
+      213: 7774003022673957217
+    second: Pirate_sword_combo_swing0001-sheet_10
+  - first:
+      213: 2097934742402498328
+    second: Pirate_sword_combo_swing0001-sheet_11
+  - first:
+      213: -6779705415602672621
+    second: Pirate_sword_combo_swing0001-sheet_12
+  - first:
+      213: 7023436440614111494
+    second: Pirate_sword_combo_swing0001-sheet_13
+  - first:
+      213: -8536769912157938033
+    second: Pirate_sword_combo_swing0001-sheet_14
+  - first:
+      213: -2969370079787822366
+    second: Pirate_sword_combo_swing0001-sheet_15
+  - first:
+      213: 8115760660066937794
+    second: Pirate_sword_combo_swing0001-sheet_16
+  - first:
+      213: -8486070824359473116
+    second: Pirate_sword_combo_swing0001-sheet_17
+  - first:
+      213: -1340846726994869813
+    second: Pirate_sword_combo_swing0001-sheet_18
+  - first:
+      213: -2636540851407304610
+    second: Pirate_sword_combo_swing0001-sheet_19
+  - first:
+      213: 5780442590710175870
+    second: Pirate_sword_combo_swing0001-sheet_20
+  - first:
+      213: 4837275934141169290
+    second: Pirate_sword_combo_swing0001-sheet_21
+  - first:
+      213: 6013651668300959417
+    second: Pirate_sword_combo_swing0001-sheet_22
+  - first:
+      213: -1028554559738603477
+    second: Pirate_sword_combo_swing0001-sheet_23
+  - first:
+      213: 2207487283056712770
+    second: Pirate_sword_combo_swing0001-sheet_24
+  - first:
+      213: -7527082618254767256
+    second: Pirate_sword_combo_swing0001-sheet_25
+  - first:
+      213: 5322224841720797520
+    second: Pirate_sword_combo_swing0001-sheet_26
+  - first:
+      213: -2799875677370017080
+    second: Pirate_sword_combo_swing0001-sheet_27
+  - first:
+      213: -3514469228081989637
+    second: Pirate_sword_combo_swing0001-sheet_28
+  - first:
+      213: 2915909760370827051
+    second: Pirate_sword_combo_swing0001-sheet_29
+  - first:
+      213: -7030999329439707735
+    second: Pirate_sword_combo_swing0001-sheet_30
+  - first:
+      213: -1260966027979489559
+    second: Pirate_sword_combo_swing0001-sheet_31
+  - first:
+      213: 7361103588849893864
+    second: Pirate_sword_combo_swing0001-sheet_32
+  - first:
+      213: -8756687598541332516
+    second: Pirate_sword_combo_swing0001-sheet_33
+  - first:
+      213: 6754823004775287479
+    second: Pirate_sword_combo_swing0001-sheet_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 19
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e521ab1642f5084d0800000000000000
+      internalID: -3134400730786819490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 19
+        width: 81
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60c1c72b0cf1e990800000000000000
+      internalID: -7358323191304830868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 19
+        width: 91
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e7a2d2ee05f0410800000000000000
+      internalID: 1445462989299416614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 19
+        width: 80
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5a544e6d11d2750800000000000000
+      internalID: 6281696669902153157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 19
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57678f4f21a0dd650800000000000000
+      internalID: 6259170133650470517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 19
+        width: 78
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b562c10d2212d050800000000000000
+      internalID: 5823737252655818161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 19
+        width: 53
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a03d8b74d4b9c570800000000000000
+      internalID: 8487513797455327398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 19
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a23a5d416ecce10800000000000000
+      internalID: 2219401693544786507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 19
+        width: 75
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6f60511c2bb7b60800000000000000
+      internalID: 7744980526544910057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 19
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e602fe3a49d8c460800000000000000
+      internalID: 7262293312041780969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 19
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1615b498f8ec2eb60800000000000000
+      internalID: 7774003022673957217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 19
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff9da688c5d1d10800000000000000
+      internalID: 2097934742402498328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 19
+        width: 74
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ce53d48d5a9e1a0800000000000000
+      internalID: -6779705415602672621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 19
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60986512b32487160800000000000000
+      internalID: 7023436440614111494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 19
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e5590aefc478980800000000000000
+      internalID: -8536769912157938033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 19
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2d29315adaac6d0800000000000000
+      internalID: -2969370079787822366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 19
+        width: 53
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb21693259f0a070800000000000000
+      internalID: 8115760660066937794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 19
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4205f3fdb8b6b3a80800000000000000
+      internalID: -8486070824359473116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 19
+        width: 50
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1c933810b546de0800000000000000
+      internalID: -1340846726994869813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 19
+        width: 51
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58cf0c8010296bd0800000000000000
+      internalID: -2636540851407304610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 19
+        width: 46
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7891dff8e1483050800000000000000
+      internalID: 5780442590710175870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 19
+        width: 46
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb70745d4712340800000000000000
+      internalID: 4837275934141169290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2833
+        y: 19
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be8304a458c47350800000000000000
+      internalID: 6013651668300959417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2976
+        y: 19
+        width: 53
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b281ca2d317d9b1f0800000000000000
+      internalID: -1028554559738603477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 19
+        width: 46
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c99c8fcf192ae10800000000000000
+      internalID: 2207487283056712770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 3205
+        y: 19
+        width: 81
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b48e72d3e6a8790800000000000000
+      internalID: -7527082618254767256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 19
+        width: 84
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05917819b475cd940800000000000000
+      internalID: 5322224841720797520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 3487
+        y: 19
+        width: 52
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca9a13e7e7d429d0800000000000000
+      internalID: -2799875677370017080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 19
+        width: 51
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7b1268bd81a3fc0800000000000000
+      internalID: -3514469228081989637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 3748
+        y: 19
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f5ff75a74677820800000000000000
+      internalID: 2915909760370827051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 19
+        width: 52
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad8cb89c5fdc6e90800000000000000
+      internalID: -7030999329439707735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 4002
+        y: 19
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee72741416208ee0800000000000000
+      internalID: -1260966027979489559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 4131
+        y: 19
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1404896b4e72660800000000000000
+      internalID: 7361103588849893864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 4245
+        y: 19
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf10e7260ff97680800000000000000
+      internalID: -8756687598541332516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_sword_combo_swing0001-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 4373
+        y: 19
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba8448fbb3fdbd50800000000000000
+      internalID: 6754823004775287479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pirate_sword_combo_swing0001-sheet_0: -3134400730786819490
+      Pirate_sword_combo_swing0001-sheet_1: -7358323191304830868
+      Pirate_sword_combo_swing0001-sheet_10: 7774003022673957217
+      Pirate_sword_combo_swing0001-sheet_11: 2097934742402498328
+      Pirate_sword_combo_swing0001-sheet_12: -6779705415602672621
+      Pirate_sword_combo_swing0001-sheet_13: 7023436440614111494
+      Pirate_sword_combo_swing0001-sheet_14: -8536769912157938033
+      Pirate_sword_combo_swing0001-sheet_15: -2969370079787822366
+      Pirate_sword_combo_swing0001-sheet_16: 8115760660066937794
+      Pirate_sword_combo_swing0001-sheet_17: -8486070824359473116
+      Pirate_sword_combo_swing0001-sheet_18: -1340846726994869813
+      Pirate_sword_combo_swing0001-sheet_19: -2636540851407304610
+      Pirate_sword_combo_swing0001-sheet_2: 1445462989299416614
+      Pirate_sword_combo_swing0001-sheet_20: 5780442590710175870
+      Pirate_sword_combo_swing0001-sheet_21: 4837275934141169290
+      Pirate_sword_combo_swing0001-sheet_22: 6013651668300959417
+      Pirate_sword_combo_swing0001-sheet_23: -1028554559738603477
+      Pirate_sword_combo_swing0001-sheet_24: 2207487283056712770
+      Pirate_sword_combo_swing0001-sheet_25: -7527082618254767256
+      Pirate_sword_combo_swing0001-sheet_26: 5322224841720797520
+      Pirate_sword_combo_swing0001-sheet_27: -2799875677370017080
+      Pirate_sword_combo_swing0001-sheet_28: -3514469228081989637
+      Pirate_sword_combo_swing0001-sheet_29: 2915909760370827051
+      Pirate_sword_combo_swing0001-sheet_3: 6281696669902153157
+      Pirate_sword_combo_swing0001-sheet_30: -7030999329439707735
+      Pirate_sword_combo_swing0001-sheet_31: -1260966027979489559
+      Pirate_sword_combo_swing0001-sheet_32: 7361103588849893864
+      Pirate_sword_combo_swing0001-sheet_33: -8756687598541332516
+      Pirate_sword_combo_swing0001-sheet_34: 6754823004775287479
+      Pirate_sword_combo_swing0001-sheet_4: 6259170133650470517
+      Pirate_sword_combo_swing0001-sheet_5: 5823737252655818161
+      Pirate_sword_combo_swing0001-sheet_6: 8487513797455327398
+      Pirate_sword_combo_swing0001-sheet_7: 2219401693544786507
+      Pirate_sword_combo_swing0001-sheet_8: 7744980526544910057
+      Pirate_sword_combo_swing0001-sheet_9: 7262293312041780969
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 7a0e80bbc3ddde240afa5950b5cb9d22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 864926525911809727
+    second: Wizard_crawl0001-sheet_0
+  - first:
+      213: -1046592761700903088
+    second: Wizard_crawl0001-sheet_1
+  - first:
+      213: -1189665758332629957
+    second: Wizard_crawl0001-sheet_2
+  - first:
+      213: 4842041120584426308
+    second: Wizard_crawl0001-sheet_3
+  - first:
+      213: 7266564402519435929
+    second: Wizard_crawl0001-sheet_4
+  - first:
+      213: -8985732296186375814
+    second: Wizard_crawl0001-sheet_5
+  - first:
+      213: -4679921600147003990
+    second: Wizard_crawl0001-sheet_6
+  - first:
+      213: 340291388628983351
+    second: Wizard_crawl0001-sheet_7
+  - first:
+      213: 5900908835045216547
+    second: Wizard_crawl0001-sheet_8
+  - first:
+      213: 2936480199195070324
+    second: Wizard_crawl0001-sheet_9
+  - first:
+      213: 804611523698653149
+    second: Wizard_crawl0001-sheet_10
+  - first:
+      213: 4563934517553138371
+    second: Wizard_crawl0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 19
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe39cdb716d00c00800000000000000
+      internalID: 864926525911809727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 19
+        width: 75
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0579256ad61c971f0800000000000000
+      internalID: -1046592761700903088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 19
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c4321cb457d7fe0800000000000000
+      internalID: -1189665758332629957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 19
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443e444beb2623340800000000000000
+      internalID: 4842041120584426308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 19
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a6badf2d508d460800000000000000
+      internalID: 7266564402519435929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 19
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a715e07c5144c4380800000000000000
+      internalID: -8985732296186375814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 19
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa56f8699149d0fb0800000000000000
+      internalID: -4679921600147003990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 19
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eda5b0735f8b400800000000000000
+      internalID: 340291388628983351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 19
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32195d4325d34e150800000000000000
+      internalID: 5900908835045216547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 19
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f8dfade2970c820800000000000000
+      internalID: 2936480199195070324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 19
+        width: 75
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd77e34faed8a2b00800000000000000
+      internalID: 804611523698653149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_crawl0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 19
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca06e0534a565f30800000000000000
+      internalID: 4563934517553138371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_crawl0001-sheet_0: 864926525911809727
+      Wizard_crawl0001-sheet_1: -1046592761700903088
+      Wizard_crawl0001-sheet_10: 804611523698653149
+      Wizard_crawl0001-sheet_11: 4563934517553138371
+      Wizard_crawl0001-sheet_2: -1189665758332629957
+      Wizard_crawl0001-sheet_3: 4842041120584426308
+      Wizard_crawl0001-sheet_4: 7266564402519435929
+      Wizard_crawl0001-sheet_5: -8985732296186375814
+      Wizard_crawl0001-sheet_6: -4679921600147003990
+      Wizard_crawl0001-sheet_7: 340291388628983351
+      Wizard_crawl0001-sheet_8: 5900908835045216547
+      Wizard_crawl0001-sheet_9: 2936480199195070324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

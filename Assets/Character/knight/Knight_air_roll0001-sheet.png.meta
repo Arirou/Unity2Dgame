@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 70a599b24f487204ba80a520ea14319b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6800040494543186575
+    second: Knight_air_roll0001-sheet_0
+  - first:
+      213: 7039740068610550945
+    second: Knight_air_roll0001-sheet_1
+  - first:
+      213: 729348076863710622
+    second: Knight_air_roll0001-sheet_2
+  - first:
+      213: 4246675111094817866
+    second: Knight_air_roll0001-sheet_3
+  - first:
+      213: -6693169834642714951
+    second: Knight_air_roll0001-sheet_4
+  - first:
+      213: 5570886428076417853
+    second: Knight_air_roll0001-sheet_5
+  - first:
+      213: -8414309541186368307
+    second: Knight_air_roll0001-sheet_6
+  - first:
+      213: -465419249924128918
+    second: Knight_air_roll0001-sheet_7
+  - first:
+      213: 8723064287608480002
+    second: Knight_air_roll0001-sheet_8
+  - first:
+      213: -138532737538947997
+    second: Knight_air_roll0001-sheet_9
+  - first:
+      213: 9062205467171509338
+    second: Knight_air_roll0001-sheet_10
+  - first:
+      213: 6378634774316397995
+    second: Knight_air_roll0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 25
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1755b78c23761a1a0800000000000000
+      internalID: -6800040494543186575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 41
+        width: 97
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acad945b4e22b160800000000000000
+      internalID: 7039740068610550945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 29
+        width: 87
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95631f263a2f1a00800000000000000
+      internalID: 729348076863710622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 25
+        width: 63
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a449c4183883fea30800000000000000
+      internalID: 4246675111094817866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 19
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bec2c05f751d13a0800000000000000
+      internalID: -6693169834642714951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 19
+        width: 54
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d332a85c0b3cf4d40800000000000000
+      internalID: 5570886428076417853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 25
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc086f9d0e5a3b80800000000000000
+      internalID: -8414309541186368307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 30
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fb4a878af7a89f0800000000000000
+      internalID: -465419249924128918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 25
+        width: 52
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201acc7b0cc8e0970800000000000000
+      internalID: 8723064287608480002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 19
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3648a3d8535d31ef0800000000000000
+      internalID: -138532737538947997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 19
+        width: 43
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a545c58dbdb63cd70800000000000000
+      internalID: 9062205467171509338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_air_roll0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 19
+        width: 42
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba535132886758850800000000000000
+      internalID: 6378634774316397995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Knight_air_roll0001-sheet_0: -6800040494543186575
+      Knight_air_roll0001-sheet_1: 7039740068610550945
+      Knight_air_roll0001-sheet_10: 9062205467171509338
+      Knight_air_roll0001-sheet_11: 6378634774316397995
+      Knight_air_roll0001-sheet_2: 729348076863710622
+      Knight_air_roll0001-sheet_3: 4246675111094817866
+      Knight_air_roll0001-sheet_4: -6693169834642714951
+      Knight_air_roll0001-sheet_5: 5570886428076417853
+      Knight_air_roll0001-sheet_6: -8414309541186368307
+      Knight_air_roll0001-sheet_7: -465419249924128918
+      Knight_air_roll0001-sheet_8: 8723064287608480002
+      Knight_air_roll0001-sheet_9: -138532737538947997
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

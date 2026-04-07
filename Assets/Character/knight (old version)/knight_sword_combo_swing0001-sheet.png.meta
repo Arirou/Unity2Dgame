@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: bfb921069a9497c4698cf73be9f2b4af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4061595980485642100
+    second: knight_sword_combo_swing0001-sheet_0
+  - first:
+      213: -3279753570523355813
+    second: knight_sword_combo_swing0001-sheet_1
+  - first:
+      213: 7802968241900801489
+    second: knight_sword_combo_swing0001-sheet_2
+  - first:
+      213: 6286590971048535968
+    second: knight_sword_combo_swing0001-sheet_3
+  - first:
+      213: 5162462613264428951
+    second: knight_sword_combo_swing0001-sheet_4
+  - first:
+      213: 2641463537706189781
+    second: knight_sword_combo_swing0001-sheet_5
+  - first:
+      213: 8119533701325382760
+    second: knight_sword_combo_swing0001-sheet_6
+  - first:
+      213: 5862941209051943095
+    second: knight_sword_combo_swing0001-sheet_7
+  - first:
+      213: -7409248910827694162
+    second: knight_sword_combo_swing0001-sheet_8
+  - first:
+      213: 3775413335470970566
+    second: knight_sword_combo_swing0001-sheet_9
+  - first:
+      213: -5515989501183192649
+    second: knight_sword_combo_swing0001-sheet_10
+  - first:
+      213: -8394901767344801110
+    second: knight_sword_combo_swing0001-sheet_11
+  - first:
+      213: -7546345280186920029
+    second: knight_sword_combo_swing0001-sheet_12
+  - first:
+      213: 7446167445923031049
+    second: knight_sword_combo_swing0001-sheet_13
+  - first:
+      213: 9195376219625917452
+    second: knight_sword_combo_swing0001-sheet_14
+  - first:
+      213: -7314824033405669218
+    second: knight_sword_combo_swing0001-sheet_15
+  - first:
+      213: 352293457894744495
+    second: knight_sword_combo_swing0001-sheet_16
+  - first:
+      213: 2682521274887329823
+    second: knight_sword_combo_swing0001-sheet_17
+  - first:
+      213: 2451364975017039313
+    second: knight_sword_combo_swing0001-sheet_18
+  - first:
+      213: 6617834317147892408
+    second: knight_sword_combo_swing0001-sheet_19
+  - first:
+      213: 2007791090026897503
+    second: knight_sword_combo_swing0001-sheet_20
+  - first:
+      213: -833490297447988181
+    second: knight_sword_combo_swing0001-sheet_21
+  - first:
+      213: -2133123564025912291
+    second: knight_sword_combo_swing0001-sheet_22
+  - first:
+      213: 6742793871382953349
+    second: knight_sword_combo_swing0001-sheet_23
+  - first:
+      213: -5233107335254800982
+    second: knight_sword_combo_swing0001-sheet_24
+  - first:
+      213: -9144144721756829725
+    second: knight_sword_combo_swing0001-sheet_25
+  - first:
+      213: 7650324209133694053
+    second: knight_sword_combo_swing0001-sheet_26
+  - first:
+      213: -1910971683669639847
+    second: knight_sword_combo_swing0001-sheet_27
+  - first:
+      213: 2532585859261250077
+    second: knight_sword_combo_swing0001-sheet_28
+  - first:
+      213: 7398293337500020686
+    second: knight_sword_combo_swing0001-sheet_29
+  - first:
+      213: 5132655743009640304
+    second: knight_sword_combo_swing0001-sheet_30
+  - first:
+      213: -8575617107528781122
+    second: knight_sword_combo_swing0001-sheet_31
+  - first:
+      213: -666432897455707014
+    second: knight_sword_combo_swing0001-sheet_32
+  - first:
+      213: 3800141410794741357
+    second: knight_sword_combo_swing0001-sheet_33
+  - first:
+      213: 6308568386554078543
+    second: knight_sword_combo_swing0001-sheet_34
+  - first:
+      213: -5983821983502768811
+    second: knight_sword_combo_swing0001-sheet_35
+  - first:
+      213: -5788579474114675945
+    second: knight_sword_combo_swing0001-sheet_36
+  - first:
+      213: 511785467453975971
+    second: knight_sword_combo_swing0001-sheet_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 19
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88bff999ff42a7c0800000000000000
+      internalID: -4061595980485642100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 19
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55e2262189fb72d0800000000000000
+      internalID: -3279753570523355813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 19
+        width: 77
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddc62c2646b94c60800000000000000
+      internalID: 7802968241900801489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 19
+        width: 74
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7a68d2e257e3750800000000000000
+      internalID: 6286590971048535968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 19
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f6cd51560c4a740800000000000000
+      internalID: 5162462613264428951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 19
+        width: 100
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3cf1ca71d58a420800000000000000
+      internalID: 2641463537706189781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 19
+        width: 97
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864ef49d1e06ea070800000000000000
+      internalID: 8119533701325382760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 19
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b05a8867f95d5150800000000000000
+      internalID: 5862941209051943095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 19
+        width: 61
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea75aa91f5f0d2990800000000000000
+      internalID: -7409248910827694162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 19
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c61505fc66f46430800000000000000
+      internalID: 3775413335470970566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 28
+        width: 14
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1113d06c44373b0800000000000000
+      internalID: -5515989501183192649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 19
+        width: 52
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa3d1912515f7b80800000000000000
+      internalID: -8394901767344801110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 19
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3530e23fef54790800000000000000
+      internalID: -7546345280186920029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 19
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908e15037d9165760800000000000000
+      internalID: 7446167445923031049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 19
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c80ead3f98c9f70800000000000000
+      internalID: 9195376219625917452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 59
+        width: 18
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e907d561c468c7a90800000000000000
+      internalID: -7314824033405669218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 60
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1a28e880993e400800000000000000
+      internalID: 352293457894744495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 19
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18561c03ea3a3520800000000000000
+      internalID: 2682521274887329823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 19
+        width: 54
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d599b6f47ff40220800000000000000
+      internalID: 2451364975017039313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 19
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba6df7af3547db50800000000000000
+      internalID: 6617834317147892408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 19
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f506f30db5b1ddb10800000000000000
+      internalID: 2007791090026897503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 19
+        width: 49
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24c0e09df8de64f0800000000000000
+      internalID: -833490297447988181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2462
+        y: 19
+        width: 45
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1468389b6f9562e0800000000000000
+      internalID: -2133123564025912291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 19
+        width: 43
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d36791d47339d50800000000000000
+      internalID: 6742793871382953349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 19
+        width: 41
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa585a2da944067b0800000000000000
+      internalID: -5233107335254800982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 19
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7cbe4c2d8791180800000000000000
+      internalID: -9144144721756829725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 2976
+        y: 19
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c2cf5c5596b2a60800000000000000
+      internalID: 7650324209133694053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 19
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d7a03e06dda75e0800000000000000
+      internalID: -1910971683669639847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 3211
+        y: 19
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ab178bb6d852320800000000000000
+      internalID: 2532585859261250077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 3335
+        y: 19
+        width: 73
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfe3d5b7940ca660800000000000000
+      internalID: 7398293337500020686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 3469
+        y: 19
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f457c443bda3740800000000000000
+      internalID: 5132655743009640304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 3597
+        y: 19
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2fbff1da94df880800000000000000
+      internalID: -8575617107528781122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 3743
+        y: 19
+        width: 48
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ca4888fca50c6f0800000000000000
+      internalID: -666432897455707014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 3871
+        y: 19
+        width: 49
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e1ca6aa70dcb430800000000000000
+      internalID: 3800141410794741357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 4004
+        y: 19
+        width: 49
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45a0d9f5898c8750800000000000000
+      internalID: 6308568386554078543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 4132
+        y: 19
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555e4221c9135fca0800000000000000
+      internalID: -5983821983502768811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 4250
+        y: 19
+        width: 61
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bf64333a5daafa0800000000000000
+      internalID: -5788579474114675945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_sword_combo_swing0001-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 4378
+        y: 19
+        width: 61
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad2dcccb2a3a1700800000000000000
+      internalID: 511785467453975971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_sword_combo_swing0001-sheet_0: -4061595980485642100
+      knight_sword_combo_swing0001-sheet_1: -3279753570523355813
+      knight_sword_combo_swing0001-sheet_10: -5515989501183192649
+      knight_sword_combo_swing0001-sheet_11: -8394901767344801110
+      knight_sword_combo_swing0001-sheet_12: -7546345280186920029
+      knight_sword_combo_swing0001-sheet_13: 7446167445923031049
+      knight_sword_combo_swing0001-sheet_14: 9195376219625917452
+      knight_sword_combo_swing0001-sheet_15: -7314824033405669218
+      knight_sword_combo_swing0001-sheet_16: 352293457894744495
+      knight_sword_combo_swing0001-sheet_17: 2682521274887329823
+      knight_sword_combo_swing0001-sheet_18: 2451364975017039313
+      knight_sword_combo_swing0001-sheet_19: 6617834317147892408
+      knight_sword_combo_swing0001-sheet_2: 7802968241900801489
+      knight_sword_combo_swing0001-sheet_20: 2007791090026897503
+      knight_sword_combo_swing0001-sheet_21: -833490297447988181
+      knight_sword_combo_swing0001-sheet_22: -2133123564025912291
+      knight_sword_combo_swing0001-sheet_23: 6742793871382953349
+      knight_sword_combo_swing0001-sheet_24: -5233107335254800982
+      knight_sword_combo_swing0001-sheet_25: -9144144721756829725
+      knight_sword_combo_swing0001-sheet_26: 7650324209133694053
+      knight_sword_combo_swing0001-sheet_27: -1910971683669639847
+      knight_sword_combo_swing0001-sheet_28: 2532585859261250077
+      knight_sword_combo_swing0001-sheet_29: 7398293337500020686
+      knight_sword_combo_swing0001-sheet_3: 6286590971048535968
+      knight_sword_combo_swing0001-sheet_30: 5132655743009640304
+      knight_sword_combo_swing0001-sheet_31: -8575617107528781122
+      knight_sword_combo_swing0001-sheet_32: -666432897455707014
+      knight_sword_combo_swing0001-sheet_33: 3800141410794741357
+      knight_sword_combo_swing0001-sheet_34: 6308568386554078543
+      knight_sword_combo_swing0001-sheet_35: -5983821983502768811
+      knight_sword_combo_swing0001-sheet_36: -5788579474114675945
+      knight_sword_combo_swing0001-sheet_37: 511785467453975971
+      knight_sword_combo_swing0001-sheet_4: 5162462613264428951
+      knight_sword_combo_swing0001-sheet_5: 2641463537706189781
+      knight_sword_combo_swing0001-sheet_6: 8119533701325382760
+      knight_sword_combo_swing0001-sheet_7: 5862941209051943095
+      knight_sword_combo_swing0001-sheet_8: -7409248910827694162
+      knight_sword_combo_swing0001-sheet_9: 3775413335470970566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

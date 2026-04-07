@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 320edcc1902442049befad3599d841b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6014922796918600960
+    second: Wizard_jump_hang0001-sheet_0
+  - first:
+      213: 3557005233509632763
+    second: Wizard_jump_hang0001-sheet_1
+  - first:
+      213: 6744397850632754246
+    second: Wizard_jump_hang0001-sheet_2
+  - first:
+      213: 1914200287811511882
+    second: Wizard_jump_hang0001-sheet_3
+  - first:
+      213: 2172206297117937118
+    second: Wizard_jump_hang0001-sheet_4
+  - first:
+      213: 3061042250961612806
+    second: Wizard_jump_hang0001-sheet_5
+  - first:
+      213: 2401486449244205307
+    second: Wizard_jump_hang0001-sheet_6
+  - first:
+      213: -6489027637268703001
+    second: Wizard_jump_hang0001-sheet_7
+  - first:
+      213: -4975164169777565859
+    second: Wizard_jump_hang0001-sheet_8
+  - first:
+      213: -6350783554330535944
+    second: Wizard_jump_hang0001-sheet_9
+  - first:
+      213: 3379114075887618634
+    second: Wizard_jump_hang0001-sheet_10
+  - first:
+      213: -9207909046304709378
+    second: Wizard_jump_hang0001-sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 20
+        width: 75
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0057bb55a6c497350800000000000000
+      internalID: 6014922796918600960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 27
+        width: 68
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa0c8ff9650d5130800000000000000
+      internalID: 3557005233509632763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 24
+        width: 69
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6449fde9c1ae89d50800000000000000
+      internalID: 6744397850632754246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 19
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46a4f7150b909a10800000000000000
+      internalID: 1914200287811511882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 19
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddc49e4e1a352e10800000000000000
+      internalID: 2172206297117937118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 21
+        width: 61
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600770b85b10b7a20800000000000000
+      internalID: 3061042250961612806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 23
+        width: 62
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf07d14b33bc35120800000000000000
+      internalID: 2401486449244205307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 23
+        width: 64
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e818e68eb752f5a0800000000000000
+      internalID: -6489027637268703001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 23
+        width: 64
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f28211c8aa4fab0800000000000000
+      internalID: -4975164169777565859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 23
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f75cb6510c7dd7a0800000000000000
+      internalID: -6350783554330535944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 23
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4acdc4495605ee20800000000000000
+      internalID: 3379114075887618634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_jump_hang0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 23
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4e6ea028fe63080800000000000000
+      internalID: -9207909046304709378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wizard_jump_hang0001-sheet_0: 6014922796918600960
+      Wizard_jump_hang0001-sheet_1: 3557005233509632763
+      Wizard_jump_hang0001-sheet_10: 3379114075887618634
+      Wizard_jump_hang0001-sheet_11: -9207909046304709378
+      Wizard_jump_hang0001-sheet_2: 6744397850632754246
+      Wizard_jump_hang0001-sheet_3: 1914200287811511882
+      Wizard_jump_hang0001-sheet_4: 2172206297117937118
+      Wizard_jump_hang0001-sheet_5: 3061042250961612806
+      Wizard_jump_hang0001-sheet_6: 2401486449244205307
+      Wizard_jump_hang0001-sheet_7: -6489027637268703001
+      Wizard_jump_hang0001-sheet_8: -4975164169777565859
+      Wizard_jump_hang0001-sheet_9: -6350783554330535944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

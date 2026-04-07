@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 1f9a8dba310902e41a00b4a4bb00efcf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9214189814633858412
+    second: Pirate_punch_combo0001-sheet_0
+  - first:
+      213: 8075279167548687997
+    second: Pirate_punch_combo0001-sheet_1
+  - first:
+      213: 313629117411666250
+    second: Pirate_punch_combo0001-sheet_2
+  - first:
+      213: -553687257089372191
+    second: Pirate_punch_combo0001-sheet_3
+  - first:
+      213: -4626440301043395385
+    second: Pirate_punch_combo0001-sheet_4
+  - first:
+      213: -132727768626523128
+    second: Pirate_punch_combo0001-sheet_5
+  - first:
+      213: 356796113940742791
+    second: Pirate_punch_combo0001-sheet_6
+  - first:
+      213: -1861388524441583457
+    second: Pirate_punch_combo0001-sheet_7
+  - first:
+      213: 6328511100495887564
+    second: Pirate_punch_combo0001-sheet_8
+  - first:
+      213: 6496225008537081853
+    second: Pirate_punch_combo0001-sheet_9
+  - first:
+      213: 5895463997004345861
+    second: Pirate_punch_combo0001-sheet_10
+  - first:
+      213: 5736385334172015297
+    second: Pirate_punch_combo0001-sheet_11
+  - first:
+      213: 8878170453432663867
+    second: Pirate_punch_combo0001-sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 19
+        width: 48
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49af9b5be2f902080800000000000000
+      internalID: -9214189814633858412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 19
+        width: 53
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d760ad34e97211070800000000000000
+      internalID: 8075279167548687997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 19
+        width: 47
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49aa86450c3a5400800000000000000
+      internalID: 313629117411666250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 19
+        width: 48
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef078c8f58e058f0800000000000000
+      internalID: -553687257089372191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 19
+        width: 47
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4d1c1ee059bcfb0800000000000000
+      internalID: -4626440301043395385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 19
+        width: 48
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8049f233cc4782ef0800000000000000
+      internalID: -132727768626523128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 19
+        width: 53
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7828dacdc2893f400800000000000000
+      internalID: 356796113940742791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 19
+        width: 49
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90cba3cff40b26e0800000000000000
+      internalID: -1861388524441583457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 19
+        width: 52
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc7c26e05363d750800000000000000
+      internalID: 6328511100495887564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 19
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79cde0a3a372a50800000000000000
+      internalID: 6496225008537081853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 19
+        width: 46
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5027c8f0545e0d150800000000000000
+      internalID: 5895463997004345861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 19
+        width: 49
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca551a911cbb9f40800000000000000
+      internalID: 5736385334172015297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pirate_punch_combo0001-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 19
+        width: 48
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ff8342df8953b70800000000000000
+      internalID: 8878170453432663867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pirate_punch_combo0001-sheet_0: -9214189814633858412
+      Pirate_punch_combo0001-sheet_1: 8075279167548687997
+      Pirate_punch_combo0001-sheet_10: 5895463997004345861
+      Pirate_punch_combo0001-sheet_11: 5736385334172015297
+      Pirate_punch_combo0001-sheet_12: 8878170453432663867
+      Pirate_punch_combo0001-sheet_2: 313629117411666250
+      Pirate_punch_combo0001-sheet_3: -553687257089372191
+      Pirate_punch_combo0001-sheet_4: -4626440301043395385
+      Pirate_punch_combo0001-sheet_5: -132727768626523128
+      Pirate_punch_combo0001-sheet_6: 356796113940742791
+      Pirate_punch_combo0001-sheet_7: -1861388524441583457
+      Pirate_punch_combo0001-sheet_8: 6328511100495887564
+      Pirate_punch_combo0001-sheet_9: 6496225008537081853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
